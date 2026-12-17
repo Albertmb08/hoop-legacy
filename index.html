@@ -38,8 +38,6 @@
     }
     button, input, select, textarea { font-family: inherit; color: inherit; }
     .hidden { display: none !important; }
-
-    /* Top Bar */
     .topbar {
       position: sticky; top: 0; z-index: 40;
       background: rgba(9, 11, 16, 0.92);
@@ -75,8 +73,6 @@
       color: var(--text); width: 36px; height: 36px; border-radius: 10px;
       display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 16px;
     }
-
-    /* Layout */
     .container {
       max-width: 680px; margin: 0 auto;
       padding: 14px 14px calc(92px + var(--safe-bottom));
@@ -103,16 +99,12 @@
     .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
-
-    /* Stat Boxes */
     .stat-box {
       background: var(--bg3); border: 1px solid var(--border);
       border-radius: 12px; padding: 10px 8px; text-align: center;
     }
     .stat-val { font-size: 18px; font-weight: 900; line-height: 1.1; }
     .stat-lbl { font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-top: 3px; letter-spacing: 0.4px; }
-
-    /* Buttons */
     .btn {
       width: 100%; border: none; border-radius: 12px;
       padding: 13px 14px; font-size: 14px; font-weight: 800;
@@ -127,8 +119,6 @@
     .btn-dark { background: var(--bg3); border: 1px solid var(--border); color: var(--text); }
     .btn-danger { background: rgba(239,68,68,0.16); border: 1px solid rgba(239,68,68,0.45); color: #fca5a5; }
     .btn-sm { padding: 8px 11px; font-size: 12px; border-radius: 10px; width: auto; }
-
-    /* Pills & Tags */
     .tag {
       display: inline-flex; align-items: center; gap: 4px;
       padding: 4px 8px; border-radius: 8px; font-size: 11px; font-weight: 800;
@@ -139,8 +129,6 @@
     .tag-green { background: rgba(34,197,94,0.15); border-color: rgba(34,197,94,0.4); color: #86efac; }
     .tag-purple { background: rgba(168,85,247,0.18); border-color: rgba(168,85,247,0.45); color: #d8b4fe; }
     .tag-red { background: rgba(239,68,68,0.15); border-color: rgba(239,68,68,0.4); color: #fca5a5; }
-
-    /* Inputs & Sliders */
     .field { margin-bottom: 12px; }
     .field label { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
     .input, .select {
@@ -148,11 +136,7 @@
       border-radius: 11px; padding: 11px 12px; font-size: 15px; outline: none;
     }
     .input:focus, .select:focus { border-color: var(--gold); }
-    input[type="range"] {
-      width: 100%; accent-color: var(--gold); height: 26px; cursor: pointer;
-    }
-
-    /* Position Selector */
+    input[type="range"] { width: 100%; accent-color: var(--gold); height: 26px; cursor: pointer; }
     .pos-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
     .pos-btn {
       background: var(--bg3); border: 1px solid var(--border); border-radius: 11px;
@@ -160,8 +144,6 @@
     }
     .pos-btn small { display: block; font-size: 9px; color: var(--muted); font-weight: 600; margin-top: 2px; }
     .pos-btn.active { background: rgba(245,184,46,0.18); border-color: var(--gold); color: var(--gold); }
-
-    /* Attribute Rows */
     .cat-header {
       font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.9px;
       padding: 6px 10px; border-radius: 8px; margin: 12px 0 6px;
@@ -172,7 +154,6 @@
     .cat-ply { background: rgba(245,184,46,0.16); color: #fde047; }
     .cat-def { background: rgba(239,68,68,0.16); color: #fca5a5; }
     .cat-phy { background: rgba(168,85,247,0.16); color: #d8b4fe; }
-
     .attr-row {
       display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center;
       padding: 8px 10px; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05);
@@ -194,26 +175,17 @@
     }
     .step-btn:disabled { opacity: 0.28; }
     .step-val { min-width: 28px; text-align: center; font-weight: 900; font-size: 14px; }
-
-    /* Badges */
     .badge-item {
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       padding: 10px; background: var(--bg3); border: 1px solid var(--border);
       border-radius: 12px; margin-bottom: 8px;
     }
-    .tier-0 { color: var(--muted); }
-    .tier-1 { color: #cd7f32; }
-    .tier-2 { color: #e2e8f0; }
-    .tier-3 { color: var(--gold); }
-    .tier-4 { color: #c084fc; }
-    .tier-5 { color: #f43f5e; text-shadow: 0 0 10px rgba(244,63,94,0.5); }
-
-    /* Bottom Nav */
+    .tier-0 { color: var(--muted); } .tier-1 { color: #cd7f32; } .tier-2 { color: #e2e8f0; }
+    .tier-3 { color: var(--gold); } .tier-4 { color: #c084fc; } .tier-5 { color: #f43f5e; text-shadow: 0 0 10px rgba(244,63,94,0.5); }
     .bottom-nav {
       position: fixed; bottom: 0; left: 0; right: 0; z-index: 45;
       background: rgba(12, 15, 23, 0.96);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
       border-top: 1px solid var(--border);
       padding: 6px 8px calc(8px + var(--safe-bottom));
       display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
@@ -226,40 +198,29 @@
     }
     .nav-btn span.ico { font-size: 19px; line-height: 1; }
     .nav-btn.active { color: var(--gold); background: rgba(245,184,46,0.1); }
-
-    /* Tables & Lists */
     .table-wrap { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; font-size: 12px; }
     th, td { padding: 8px 6px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.06); white-space: nowrap; }
     th { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
     tr.highlight { background: rgba(245,184,46,0.12); color: var(--gold); font-weight: 800; }
-
-    /* News / Log Feed */
     .feed-item {
       padding: 10px; border-radius: 11px; background: var(--bg3);
       border-left: 3px solid var(--gold); margin-bottom: 8px; font-size: 13px; line-height: 1.38;
     }
     .feed-meta { font-size: 10px; color: var(--muted); font-weight: 700; margin-bottom: 3px; text-transform: uppercase; }
-
-    /* Modal */
     .modal-backdrop {
       position: fixed; inset: 0; z-index: 80;
       background: rgba(4, 6, 10, 0.84);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      display: flex; align-items: flex-end; justify-content: center;
-      padding: 12px;
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      display: flex; align-items: flex-end; justify-content: center; padding: 12px;
     }
     @media (min-width: 640px) { .modal-backdrop { align-items: center; } }
     .modal {
       width: 100%; max-width: 560px; max-height: 88dvh; overflow-y: auto;
       background: var(--bg2); border: 1px solid var(--border);
-      border-radius: 20px; padding: 16px;
-      padding-bottom: calc(18px + var(--safe-bottom));
+      border-radius: 20px; padding: 16px; padding-bottom: calc(18px + var(--safe-bottom));
       box-shadow: 0 24px 60px rgba(0,0,0,0.65);
     }
-
-    /* Scoreboard */
     .scoreboard {
       display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px;
       background: #0b0e16; border: 1px solid var(--border); border-radius: 14px;
@@ -268,8 +229,6 @@
     .sb-team { font-size: 12px; font-weight: 800; color: var(--muted); }
     .sb-score { font-size: 32px; font-weight: 900; line-height: 1.1; }
     .sb-clock { font-size: 11px; font-weight: 800; color: var(--gold); background: rgba(245,184,46,0.14); padding: 4px 8px; border-radius: 999px; }
-
-    /* Toast */
     .toast {
       position: fixed; top: calc(64px + var(--safe-top)); left: 50%; transform: translateX(-50%);
       z-index: 100; background: #1e293b; border: 1px solid var(--gold);
@@ -278,12 +237,8 @@
       pointer-events: none; opacity: 0; transition: opacity 0.2s;
     }
     .toast.show { opacity: 1; }
-
-    /* Progress Bar */
     .pbar { height: 8px; background: #0c0f17; border-radius: 999px; overflow: hidden; }
     .pbar > div { height: 100%; background: linear-gradient(90deg, var(--orange), var(--gold)); border-radius: 999px; }
-
-    /* Sticky Upgrade Cart */
     .cart-bar {
       position: sticky; bottom: calc(74px + var(--safe-bottom)); z-index: 30;
       background: rgba(18, 22, 33, 0.96); border: 1px solid var(--gold);
@@ -291,8 +246,6 @@
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       box-shadow: 0 10px 30px rgba(0,0,0,0.6);
     }
-
-    /* Builder Step Indicator */
     .steps-bar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 14px; }
     .step-pill {
       padding: 8px 6px; border-radius: 10px; text-align: center;
@@ -306,7 +259,6 @@
 
 <div id="toast" class="toast">Guardado</div>
 
-<!-- ==================== BUILDER SCREEN ==================== -->
 <div id="builderScreen" class="container" style="padding-top: calc(16px + var(--safe-top)); padding-bottom: calc(36px + var(--safe-bottom));">
   <div class="between" style="margin-bottom:10px;">
     <div>
@@ -315,75 +267,38 @@
     </div>
     <button id="btnLoadExisting" class="btn btn-dark btn-sm hidden" onclick="resumeSavedCareer()">Continuar</button>
   </div>
-
   <div class="steps-bar">
     <div id="bsp1" class="step-pill active">1. Físico</div>
     <div id="bsp2" class="step-pill">2. Potencial 99</div>
     <div id="bsp3" class="step-pill">3. Inicio HS</div>
   </div>
-
-  <!-- STEP 1: IDENTITY & PHYSICALS -->
   <div id="builderStep1">
     <div class="card">
       <div class="card-title">Identidad del Prospecto</div>
       <div class="grid2">
-        <div class="field">
-          <label>Nombre</label>
-          <input id="bFirst" class="input" value="Mateo" maxlength="16" />
-        </div>
-        <div class="field">
-          <label>Apellido</label>
-          <input id="bLast" class="input" value="Vega" maxlength="18" />
-        </div>
+        <div class="field"><label>Nombre</label><input id="bFirst" class="input" value="Mateo" maxlength="16" /></div>
+        <div class="field"><label>Apellido</label><input id="bLast" class="input" value="Vega" maxlength="18" /></div>
       </div>
       <div class="grid2">
-        <div class="field">
-          <label>Dorsal (#)</label>
-          <input id="bNumber" class="input" type="number" min="0" max="99" value="7" />
-        </div>
-        <div class="field">
-          <label>Mano hábil</label>
-          <select id="bHand" class="select">
-            <option value="Diestro">Diestro</option>
-            <option value="Zurdo">Zurdo</option>
-          </select>
-        </div>
+        <div class="field"><label>Dorsal (#)</label><input id="bNumber" class="input" type="number" min="0" max="99" value="7" /></div>
+        <div class="field"><label>Mano hábil</label><select id="bHand" class="select"><option value="Diestro">Diestro</option><option value="Zurdo">Zurdo</option></select></div>
       </div>
-      <div class="field" style="margin-bottom:0;">
-        <label>Posición</label>
-        <div class="pos-grid" id="posGrid"></div>
-      </div>
+      <div class="field" style="margin-bottom:0;"><label>Posición</label><div class="pos-grid" id="posGrid"></div></div>
     </div>
-
     <div class="card">
       <div class="card-title">Medidas Físicas <span class="small" style="color:var(--gold);">Modifican tus topes</span></div>
-      <div class="field">
-        <label><span>Altura</span><strong id="lblHeight" style="color:var(--text);">196 cm (6'5")</strong></label>
-        <input id="bHeight" type="range" min="175" max="224" value="196" oninput="updateBuilderPhysicals()" />
-      </div>
-      <div class="field">
-        <label><span>Peso</span><strong id="lblWeight" style="color:var(--text);">93 kg (205 lbs)</strong></label>
-        <input id="bWeight" type="range" min="74" max="134" value="93" oninput="updateBuilderPhysicals()" />
-      </div>
-      <div class="field" style="margin-bottom:0;">
-        <label><span>Envergadura</span><strong id="lblWing" style="color:var(--text);">206 cm (6'9")</strong></label>
-        <input id="bWing" type="range" min="180" max="240" value="206" oninput="updateBuilderPhysicals()" />
-      </div>
+      <div class="field"><label><span>Altura</span><strong id="lblHeight" style="color:var(--text);">196 cm (6'5")</strong></label><input id="bHeight" type="range" min="175" max="224" value="196" oninput="updateBuilderPhysicals()" /></div>
+      <div class="field"><label><span>Peso</span><strong id="lblWeight" style="color:var(--text);">93 kg (205 lbs)</strong></label><input id="bWeight" type="range" min="74" max="134" value="93" oninput="updateBuilderPhysicals()" /></div>
+      <div class="field" style="margin-bottom:0;"><label><span>Envergadura</span><strong id="lblWing" style="color:var(--text);">206 cm (6'9")</strong></label><input id="bWing" type="range" min="180" max="240" value="206" oninput="updateBuilderPhysicals()" /></div>
     </div>
-
     <div class="card card-glow">
       <div class="card-title">Topes Físicos Clave</div>
       <div class="grid4" id="physCapsPreview"></div>
       <p class="muted small" style="margin:10px 0 0;">Más altura y envergadura elevan tus topes de defensa, rebote y mate; menos altura te da más velocidad, manejo y triple.</p>
     </div>
-
     <button class="btn btn-primary" onclick="goBuilderStep(2)">Siguiente: Diseñar Potencial (99 OVR) →</button>
-    <div style="margin-top:10px;">
-      <button class="btn btn-dark btn-sm" style="width:100%;" onclick="openBackupModal()">Importar partida guardada por código</button>
-    </div>
+    <div style="margin-top:10px;"><button class="btn btn-dark btn-sm" style="width:100%;" onclick="openBackupModal()">Importar partida guardada por código</button></div>
   </div>
-
-  <!-- STEP 2: MAX POTENTIAL BUILDER -->
   <div id="builderStep2" class="hidden">
     <div class="card card-glow" style="position:sticky; top:calc(8px + var(--safe-top)); z-index:20;">
       <div class="between">
@@ -392,16 +307,10 @@
           <div id="bArchName" style="font-size:17px; font-weight:900; color:var(--gold);">Creador de Tiros 3 Niveles</div>
           <div id="bComps" class="small muted">Comp: Anthony Edwards • Devin Booker</div>
         </div>
-        <div class="ovr-badge" style="width:54px; height:54px; font-size:21px;">
-          <div id="bPotOvr">99</div>
-          <span>POT</span>
-        </div>
+        <div class="ovr-badge" style="width:54px; height:54px; font-size:21px;"><div id="bPotOvr">99</div><span>POT</span></div>
       </div>
       <div style="margin-top:10px;">
-        <div class="between small" style="margin-bottom:4px;">
-          <span>Presupuesto de Potencial</span>
-          <strong id="bBudgetTxt" style="color:var(--cyan);">Restante: 0 pts</strong>
-        </div>
+        <div class="between small" style="margin-bottom:4px;"><span>Presupuesto de Potencial</span><strong id="bBudgetTxt" style="color:var(--cyan);">Restante: 0 pts</strong></div>
         <div class="pbar"><div id="bBudgetBar" style="width:100%;"></div></div>
       </div>
       <div class="row" style="margin-top:10px;">
@@ -411,21 +320,13 @@
         <button class="btn btn-dark btn-sm" style="flex:1;" onclick="presetPotential('reset')">Base</button>
       </div>
     </div>
-
     <div id="potAttrList"></div>
-
-    <div class="card">
-      <div class="card-title">Insignias Desbloqueables con este Potencial</div>
-      <div id="bUnlockBadges" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
-    </div>
-
+    <div class="card"><div class="card-title">Insignias Desbloqueables con este Potencial</div><div id="bUnlockBadges" style="display:flex; flex-wrap:wrap; gap:6px;"></div></div>
     <div class="grid2">
       <button class="btn btn-dark" onclick="goBuilderStep(1)">← Físico</button>
       <button id="btnToStep3" class="btn btn-primary" onclick="goBuilderStep(3)">Siguiente: Nivel Inicial →</button>
     </div>
   </div>
-
-  <!-- STEP 3: HIGH SCHOOL STARTING LEVEL (+60 PTS) -->
   <div id="builderStep3" class="hidden">
     <div class="card card-glow" style="position:sticky; top:calc(8px + var(--safe-top)); z-index:20;">
       <div class="between">
@@ -434,16 +335,10 @@
           <div style="font-size:16px; font-weight:900;">Reparte tus puntos iniciales</div>
           <div class="small muted">Empiezas sin pulir y eliges en qué destacar desde el día 1.</div>
         </div>
-        <div class="ovr-badge" style="width:54px; height:54px; font-size:21px;">
-          <div id="bStartOvr">62</div>
-          <span>OVR</span>
-        </div>
+        <div class="ovr-badge" style="width:54px; height:54px; font-size:21px;"><div id="bStartOvr">62</div><span>OVR</span></div>
       </div>
       <div style="margin-top:10px;">
-        <div class="between small" style="margin-bottom:4px;">
-          <span>Puntos de mejora iniciales</span>
-          <strong id="bStartPtsTxt" style="color:var(--gold);">60 / 60 disponibles</strong>
-        </div>
+        <div class="between small" style="margin-bottom:4px;"><span>Puntos de mejora iniciales</span><strong id="bStartPtsTxt" style="color:var(--gold);">60 / 60 disponibles</strong></div>
         <div class="pbar"><div id="bStartPtsBar" style="width:100%;"></div></div>
       </div>
       <div class="row" style="margin-top:10px;">
@@ -451,9 +346,7 @@
         <button class="btn btn-dark btn-sm" style="flex:1;" onclick="resetStartPoints()">Reiniciar puntos</button>
       </div>
     </div>
-
     <div id="startAttrList"></div>
-
     <div class="grid2" style="margin-top:12px;">
       <button class="btn btn-dark" onclick="goBuilderStep(2)">← Potencial</button>
       <button class="btn btn-primary" onclick="finishBuilder()">🏀 Comenzar Carrera HS</button>
@@ -461,14 +354,10 @@
   </div>
 </div>
 
-<!-- ==================== MAIN GAME SCREEN ==================== -->
 <div id="gameScreen" class="hidden">
   <header class="topbar">
     <div class="tb-left">
-      <div class="ovr-badge">
-        <div id="topOvr">65</div>
-        <span>OVR</span>
-      </div>
+      <div class="ovr-badge"><div id="topOvr">65</div><span>OVR</span></div>
       <div class="tb-info">
         <div id="topName" class="tb-name">Mateo Vega #7</div>
         <div id="topSub" class="tb-sub">HS Senior • Oak Hill Prep</div>
@@ -479,17 +368,11 @@
       <button class="icon-btn" title="Guardado y Ajustes" onclick="openBackupModal()">⚙️</button>
     </div>
   </header>
-
   <main class="container">
-    <!-- TAB 1: INICIO / SIMULACIÓN -->
     <section id="tab-home">
       <div class="card card-glow" id="stageHeaderCard"></div>
-
       <div class="card">
-        <div class="card-title">
-          <span>Próximo Partido</span>
-          <span id="nextGameBadge" class="tag tag-gold">Temporada Regular</span>
-        </div>
+        <div class="card-title"><span>Próximo Partido</span><span id="nextGameBadge" class="tag tag-gold">Temporada Regular</span></div>
         <div id="nextMatchupBox"></div>
         <div id="simButtonsWrap">
           <div class="grid2" style="margin-top:10px;">
@@ -502,22 +385,12 @@
           </div>
         </div>
       </div>
-
       <div class="card">
-        <div class="card-title">
-          <span>Promedios de Temporada</span>
-          <span id="seasonGamesTxt" class="small muted">0 PJ</span>
-        </div>
+        <div class="card-title"><span>Promedios de Temporada</span><span id="seasonGamesTxt" class="small muted">0 PJ</span></div>
         <div class="grid4" id="seasonStatsGrid"></div>
       </div>
-
-      <div class="card">
-        <div class="card-title">Últimas Noticias y Partidos</div>
-        <div id="newsFeed"></div>
-      </div>
+      <div class="card"><div class="card-title">Últimas Noticias y Partidos</div><div id="newsFeed"></div></div>
     </section>
-
-    <!-- TAB 2: MEJORAR (2K ATTRIBUTES & BADGES) -->
     <section id="tab-upgrade" class="hidden">
       <div class="card card-glow">
         <div class="between">
@@ -536,7 +409,6 @@
           <button id="subBtnBadges" class="btn btn-dark btn-sm" style="width:100%;" onclick="setUpgradeSubtab('badges')">Insignias (Badges)</button>
         </div>
       </div>
-
       <div id="upgAttrsPanel">
         <div id="upgradeAttrList"></div>
         <div id="upgradeCartBar" class="cart-bar hidden">
@@ -550,32 +422,18 @@
           </div>
         </div>
       </div>
-
-      <div id="upgBadgesPanel" class="hidden">
-        <div id="badgesList"></div>
-      </div>
+      <div id="upgBadgesPanel" class="hidden"><div id="badgesList"></div></div>
     </section>
-
-    <!-- TAB 3: LIGA / DRAFT / CLASIFICACIÓN -->
     <section id="tab-league" class="hidden">
       <div class="card card-glow" id="leagueSummaryCard"></div>
       <div class="card">
-        <div class="card-title">
-          <span id="standingsTitle">Clasificación</span>
-          <span id="standingsSub" class="small muted"></span>
-        </div>
+        <div class="card-title"><span id="standingsTitle">Clasificación</span><span id="standingsSub" class="small muted"></span></div>
         <div class="table-wrap" id="standingsTable"></div>
       </div>
       <div class="card" id="draftOrPlayoffCard"></div>
     </section>
-
-    <!-- TAB 4: VIDA / DECISIONES / ENTRENO / PATROCINIOS -->
     <section id="tab-life" class="hidden">
-      <div class="card card-glow">
-        <div class="card-title">Estado del Jugador</div>
-        <div class="grid3" id="lifeMetricsGrid"></div>
-      </div>
-
+      <div class="card card-glow"><div class="card-title">Estado del Jugador</div><div class="grid3" id="lifeMetricsGrid"></div></div>
       <div class="card">
         <div class="card-title">Entrenamiento y Recuperación <span id="trainLimitTxt" class="small muted">1 acción / semana</span></div>
         <div class="grid2">
@@ -585,37 +443,20 @@
           <button class="btn btn-green" onclick="doTraining('rest')">🧊 Crioterapia<br><small class="muted">Recupera Energía</small></button>
         </div>
       </div>
-
       <div class="card">
         <div class="card-title">Contrato y Patrocinadores</div>
         <div id="contractBox"></div>
         <div id="endorsementsBox" style="margin-top:10px;"></div>
       </div>
-
-      <div class="card" id="nbaActionsCard">
-        <div class="card-title">Gestión de Carrera</div>
-        <div id="careerActionsBox"></div>
-      </div>
+      <div class="card" id="nbaActionsCard"><div class="card-title">Gestión de Carrera</div><div id="careerActionsBox"></div></div>
     </section>
-
-    <!-- TAB 5: PERFIL / CARRERA / TROFEOS -->
     <section id="tab-profile" class="hidden">
       <div class="card card-glow" id="profileHeroCard"></div>
-      <div class="card">
-        <div class="card-title">Récords Personales (Career Highs)</div>
-        <div class="grid4" id="careerHighsGrid"></div>
-      </div>
-      <div class="card">
-        <div class="card-title">Vitrina de Trofeos y Premios</div>
-        <div id="trophiesBox"></div>
-      </div>
-      <div class="card">
-        <div class="card-title">Historial de Temporadas</div>
-        <div class="table-wrap" id="careerHistoryTable"></div>
-      </div>
+      <div class="card"><div class="card-title">Récords Personales (Career Highs)</div><div class="grid4" id="careerHighsGrid"></div></div>
+      <div class="card"><div class="card-title">Vitrina de Trofeos y Premios</div><div id="trophiesBox"></div></div>
+      <div class="card"><div class="card-title">Historial de Temporadas</div><div class="table-wrap" id="careerHistoryTable"></div></div>
     </section>
   </main>
-
   <nav class="bottom-nav">
     <button class="nav-btn active" data-tab="home" onclick="switchTab('home')"><span class="ico">🏀</span>Inicio</button>
     <button class="nav-btn" data-tab="upgrade" onclick="switchTab('upgrade')"><span class="ico">⚡</span>Mejorar</button>
@@ -625,11 +466,7 @@
   </nav>
 </div>
 
-<!-- ==================== MODAL CONTAINER ==================== -->
-<div id="modalBackdrop" class="modal-backdrop hidden">
-  <div id="modalContent" class="modal"></div>
-</div>
-
+<div id="modalBackdrop" class="modal-backdrop hidden"><div id="modalContent" class="modal"></div></div>
 <script>
 /* ============================================================================
    HOOP LEGACY 2K27 — CORE DATA & CONSTANTS
@@ -758,17 +595,11 @@ const BRANDS = [
   { id: 'gatorade', name: 'Gatorade Fuel', minFans: 25000, vcPerGame: 110, bonus: 1400 }
 ];
 
-/* ============================================================================
-   UTILITIES
-============================================================================ */
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const rand = (lo, hi) => lo + Math.random() * (hi - lo);
 const randInt = (lo, hi) => Math.floor(rand(lo, hi + 1));
 const pick = arr => arr[Math.floor(Math.random() * arr.length)];
-const fmtHeight = cm => {
-  const inches = Math.round(cm / 2.54);
-  return `${cm} cm (${Math.floor(inches / 12)}'${inches % 12}")`;
-};
+const fmtHeight = cm => { const i = Math.round(cm / 2.54); return `${cm} cm (${Math.floor(i / 12)}'${i % 12}")`; };
 const fmtWeight = kg => `${kg} kg (${Math.round(kg * 2.2046)} lbs)`;
 const fmtMoney = m => m >= 1 ? `$${m.toFixed(1)}M` : `$${Math.round(m * 1000)}K`;
 
@@ -781,50 +612,22 @@ function showToast(msg) {
 }
 
 /* ============================================================================
-   BUILDER LOGIC (3 STEPS — NBA 2K27 STYLE)
+   BUILDER LOGIC (3 STEPS)
 ============================================================================ */
 const POT_BUDGET = 910;
 const START_FREE_POINTS = 60;
-
-let builder = {
-  step: 1,
-  pos: 'SG',
-  height: 196,
-  weight: 93,
-  wing: 206,
-  caps: {},
-  pot: {},
-  startBase: {},
-  start: {}
-};
+let builder = { step: 1, pos: 'SG', height: 196, weight: 93, wing: 206, caps: {}, pot: {}, startBase: {}, start: {} };
 
 function calcPhysicalCaps(pos, h, w, wing) {
-  const hNorm = (h - 198) / 22;
-  const wNorm = (w - 100) / 25;
-  const wingDiff = (wing - h) / 15;
-  const cap = (base, dh, dw, dwing) => clamp(Math.round(base + hNorm * dh + wNorm * dw + wingDiff * dwing), 52, 99);
-
+  const hNorm = (h - 198) / 22, wNorm = (w - 100) / 25, wingDiff = (wing - h) / 15;
+  const cap = (b, dh, dw, dwg) => clamp(Math.round(b + hNorm * dh + wNorm * dw + wingDiff * dwg), 52, 99);
   return {
-    closeShot:  cap(92, 8, 3, 2),
-    layup:      cap(93, -4, -3, 1),
-    dunk:       cap(90, 9, 2, 5),
-    postCtrl:   cap(84, 15, 7, 2),
-    midRange:   cap(94, -4, -3, -2),
-    threePt:    cap(92, -10, -4, -5),
-    freeThrow:  cap(96, -3, -1, 0),
-    passAcc:    cap(93, -9, -3, 0),
-    ballHandle: cap(90, -17, -6, -2),
-    speedBall:  cap(88, -16, -7, -2),
-    intDef:     cap(82, 16, 8, 5),
-    perDef:     cap(91, -8, -4, 4),
-    steal:      cap(90, -8, -5, 6),
-    block:      cap(78, 19, 3, 9),
-    offReb:     cap(80, 17, 6, 5),
-    defReb:     cap(84, 16, 6, 5),
-    speed:      cap(89, -15, -8, -1),
-    agility:    cap(88, -14, -8, -1),
-    strength:   cap(82, 9, 16, 1),
-    vertical:   cap(89, -4, -6, 3)
+    closeShot: cap(92,8,3,2), layup: cap(93,-4,-3,1), dunk: cap(90,9,2,5), postCtrl: cap(84,15,7,2),
+    midRange: cap(94,-4,-3,-2), threePt: cap(92,-10,-4,-5), freeThrow: cap(96,-3,-1,0),
+    passAcc: cap(93,-9,-3,0), ballHandle: cap(90,-17,-6,-2), speedBall: cap(88,-16,-7,-2),
+    intDef: cap(82,16,8,5), perDef: cap(91,-8,-4,4), steal: cap(90,-8,-5,6), block: cap(78,19,3,9),
+    offReb: cap(80,17,6,5), defReb: cap(84,16,6,5),
+    speed: cap(89,-15,-8,-1), agility: cap(88,-14,-8,-1), strength: cap(82,9,16,1), vertical: cap(89,-4,-6,3)
   };
 }
 
@@ -837,11 +640,7 @@ function calcOvrFromAttrs(attrs, pos) {
     C:  { closeShot:1.4, intDef:1.5, defReb:1.5, offReb:1.3, block:1.5, strength:1.4, postCtrl:1.2, dunk:1.1, vertical:0.8, midRange:0.8, threePt:0.7, passAcc:0.8, layup:0.7, speed:0.6, agility:0.5, perDef:0.6, freeThrow:0.6, steal:0.4, ballHandle:0.3, speedBall:0.3 }
   }[pos] || {};
   let sum = 0, wSum = 0;
-  for (const a of ATTRS) {
-    const w = weights[a.id] || 0.8;
-    sum += (attrs[a.id] || a.min) * w;
-    wSum += w;
-  }
+  for (const a of ATTRS) { const w = weights[a.id] || 0.8; sum += (attrs[a.id] || a.min) * w; wSum += w; }
   return clamp(Math.round((sum / wSum) * 1.15 + 3), 50, 99);
 }
 
@@ -850,50 +649,24 @@ function getArchetypeAndComps(attrs, pos) {
   const sht = (attrs.midRange + attrs.threePt) / 2;
   const ply = (attrs.passAcc + attrs.ballHandle + attrs.speedBall) / 3;
   const def = (attrs.intDef + attrs.perDef + attrs.steal + attrs.block + attrs.defReb) / 5;
-
   const isTwoWay = def >= 76;
-  let arch = 'Estrella Todoterreno';
-  let comps = ['Jayson Tatum', 'Paul George'];
-
-  if (sht >= 84 && ply >= 80 && fin >= 76) {
-    arch = isTwoWay ? 'Creador 2-Way de 3 Niveles' : 'Amenaza Ofensiva de 3 Niveles';
-    comps = pos === 'PG' ? ['Shai Gilgeous-Alexander', 'Luka Dončić'] : ['Devin Booker', 'Anthony Edwards'];
-  } else if (sht >= 85 && ply >= 78) {
-    arch = isTwoWay ? 'Tirador Organizador 2-Way' : 'Francotirador Creador';
-    comps = ['Stephen Curry', 'Tyrese Haliburton'];
-  } else if (fin >= 82 && attrs.dunk >= 86) {
-    arch = isTwoWay ? 'Slasher Defensivo Élite' : 'Anotador Aéreo (High-Flyer)';
-    comps = pos === 'PF' || pos === 'C' ? ['Giannis Antetokounmpo', 'Zion Williamson'] : ['Anthony Edwards', 'Ja Morant'];
-  } else if (def >= 82 && sht >= 78) {
-    arch = 'Especialista 3&D de Élite';
-    comps = ['Kawhi Leonard', 'Mikal Bridges'];
-  } else if (pos === 'C' || pos === 'PF') {
-    if (attrs.block >= 85 && attrs.threePt >= 78) {
-      arch = 'Unicornio Interior 2-Way';
-      comps = ['Victor Wembanyama', 'Chet Holmgren'];
-    } else if (attrs.passAcc >= 78 && attrs.postCtrl >= 80) {
-      arch = 'Pívot Organizador (Point Center)';
-      comps = ['Nikola Jokić', 'Domantas Sabonis'];
-    } else {
-      arch = isTwoWay ? 'Protector del Aro Dominante' : 'Bestia de la Pintura';
-      comps = ['Joel Embiid', 'Anthony Davis'];
-    }
-  } else if (ply >= 82) {
-    arch = isTwoWay ? 'Base Director 2-Way' : 'Maestro del Pick & Roll';
-    comps = ['Luka Dončić', 'Trae Young'];
-  } else if (def >= 80) {
-    arch = 'Cerrojo Defensivo (Lockdown)';
-    comps = ['Jrue Holiday', 'Alex Caruso'];
+  if (sht >= 84 && ply >= 80 && fin >= 76) return { arch: isTwoWay ? 'Creador 2-Way de 3 Niveles' : 'Amenaza Ofensiva de 3 Niveles', comps: pos === 'PG' ? ['Shai Gilgeous-Alexander', 'Luka Dončić'] : ['Devin Booker', 'Anthony Edwards'] };
+  if (sht >= 85 && ply >= 78) return { arch: isTwoWay ? 'Tirador Organizador 2-Way' : 'Francotirador Creador', comps: ['Stephen Curry', 'Tyrese Haliburton'] };
+  if (fin >= 82 && attrs.dunk >= 86) return { arch: isTwoWay ? 'Slasher Defensivo Élite' : 'Anotador Aéreo (High-Flyer)', comps: pos === 'PF' || pos === 'C' ? ['Giannis Antetokounmpo', 'Zion Williamson'] : ['Anthony Edwards', 'Ja Morant'] };
+  if (def >= 82 && sht >= 78) return { arch: 'Especialista 3&D de Élite', comps: ['Kawhi Leonard', 'Mikal Bridges'] };
+  if (pos === 'C' || pos === 'PF') {
+    if (attrs.block >= 85 && attrs.threePt >= 78) return { arch: 'Unicornio Interior 2-Way', comps: ['Victor Wembanyama', 'Chet Holmgren'] };
+    if (attrs.passAcc >= 78 && attrs.postCtrl >= 80) return { arch: 'Pívot Organizador (Point Center)', comps: ['Nikola Jokić', 'Domantas Sabonis'] };
+    return { arch: isTwoWay ? 'Protector del Aro Dominante' : 'Bestia de la Pintura', comps: ['Joel Embiid', 'Anthony Davis'] };
   }
-  return { arch, comps };
+  if (ply >= 82) return { arch: isTwoWay ? 'Base Director 2-Way' : 'Maestro del Pick & Roll', comps: ['Luka Dončić', 'Trae Young'] };
+  if (def >= 80) return { arch: 'Cerrojo Defensivo (Lockdown)', comps: ['Jrue Holiday', 'Alex Caruso'] };
+  return { arch: 'Estrella Todoterreno', comps: ['Jayson Tatum', 'Paul George'] };
 }
 
 function initBuilder() {
-  const posGrid = document.getElementById('posGrid');
-  posGrid.innerHTML = POSITIONS.map(p => `
-    <div class="pos-btn ${p.id === builder.pos ? 'active' : ''}" onclick="selectBuilderPos('${p.id}')">
-      ${p.id}<small>${p.name}</small>
-    </div>
+  document.getElementById('posGrid').innerHTML = POSITIONS.map(p => `
+    <div class="pos-btn ${p.id === builder.pos ? 'active' : ''}" onclick="selectBuilderPos('${p.id}')">${p.id}<small>${p.name}</small></div>
   `).join('');
   updateBuilderPhysicals();
   presetPotential('balanced');
@@ -902,270 +675,124 @@ function initBuilder() {
 function selectBuilderPos(posId) {
   builder.pos = posId;
   const p = POSITIONS.find(x => x.id === posId);
-  const hEl = document.getElementById('bHeight');
-  hEl.min = p.minH; hEl.max = p.maxH; hEl.value = p.defH;
+  const hEl = document.getElementById('bHeight'); hEl.min = p.minH; hEl.max = p.maxH; hEl.value = p.defH;
   document.getElementById('bWeight').value = p.defW;
-  const wEl = document.getElementById('bWing');
-  wEl.min = p.defH - 4; wEl.max = p.defH + 22; wEl.value = p.defH + 10;
+  const wEl = document.getElementById('bWing'); wEl.min = p.defH - 4; wEl.max = p.defH + 22; wEl.value = p.defH + 10;
   initBuilder();
 }
 
 function updateBuilderPhysicals() {
-  const h = +document.getElementById('bHeight').value;
-  const w = +document.getElementById('bWeight').value;
-  const wingEl = document.getElementById('bWing');
-  wingEl.min = h - 5; wingEl.max = h + 22;
-  let wing = clamp(+wingEl.value, +wingEl.min, +wingEl.max);
-  wingEl.value = wing;
-
+  const h = +document.getElementById('bHeight').value, w = +document.getElementById('bWeight').value;
+  const wingEl = document.getElementById('bWing'); wingEl.min = h - 5; wingEl.max = h + 22;
+  const wing = clamp(+wingEl.value, +wingEl.min, +wingEl.max); wingEl.value = wing;
   builder.height = h; builder.weight = w; builder.wing = wing;
   builder.caps = calcPhysicalCaps(builder.pos, h, w, wing);
-
   document.getElementById('lblHeight').textContent = fmtHeight(h);
   document.getElementById('lblWeight').textContent = fmtWeight(w);
   document.getElementById('lblWing').textContent = fmtHeight(wing);
-
-  const previewKeys = [
-    { k: 'threePt', l: '3PT Max' },
-    { k: 'dunk', l: 'Mate Max' },
-    { k: 'ballHandle', l: 'Manejo' },
-    { k: 'speed', l: 'Velocidad' },
-    { k: 'perDef', l: 'Def Ext' },
-    { k: 'intDef', l: 'Def Int' },
-    { k: 'block', l: 'Tapón' },
-    { k: 'defReb', l: 'Rebote' }
-  ];
-  document.getElementById('physCapsPreview').innerHTML = previewKeys.map(x => `
-    <div class="stat-box">
-      <div class="stat-val" style="color:${builder.caps[x.k] >= 90 ? 'var(--gold)' : 'var(--text)'};">${builder.caps[x.k]}</div>
-      <div class="stat-lbl">${x.l}</div>
-    </div>
-  `).join('');
-
-  for (const a of ATTRS) {
-    if (builder.pot[a.id]) builder.pot[a.id] = clamp(builder.pot[a.id], a.min, builder.caps[a.id]);
-  }
+  const keys = [{k:'threePt',l:'3PT Max'},{k:'dunk',l:'Mate Max'},{k:'ballHandle',l:'Manejo'},{k:'speed',l:'Velocidad'},{k:'perDef',l:'Def Ext'},{k:'intDef',l:'Def Int'},{k:'block',l:'Tapón'},{k:'defReb',l:'Rebote'}];
+  document.getElementById('physCapsPreview').innerHTML = keys.map(x => `<div class="stat-box"><div class="stat-val" style="color:${builder.caps[x.k] >= 90 ? 'var(--gold)' : 'var(--text)'};">${builder.caps[x.k]}</div><div class="stat-lbl">${x.l}</div></div>`).join('');
+  for (const a of ATTRS) if (builder.pot[a.id]) builder.pot[a.id] = clamp(builder.pot[a.id], a.min, builder.caps[a.id]);
 }
 
-function getPotSpent() {
-  return ATTRS.reduce((s, a) => s + ((builder.pot[a.id] || a.min) - a.min), 0);
-}
+const getPotSpent = () => ATTRS.reduce((s, a) => s + ((builder.pot[a.id] || a.min) - a.min), 0);
 
 function presetPotential(mode) {
   for (const a of ATTRS) builder.pot[a.id] = a.min;
-  if (mode === 'reset') {
-    if (builder.step === 2) renderPotentialStep();
-    return;
-  }
-  const priorities = {
-    balanced: {
-      PG: ['threePt','ballHandle','passAcc','speedBall','speed','layup','perDef','midRange','agility','steal','freeThrow','closeShot','dunk'],
-      SG: ['threePt','midRange','dunk','layup','ballHandle','perDef','speed','speedBall','agility','steal','passAcc','vertical','freeThrow'],
-      SF: ['threePt','dunk','midRange','perDef','layup','speed','defReb','ballHandle','intDef','strength','vertical','steal','passAcc'],
-      PF: ['dunk','closeShot','intDef','defReb','block','strength','threePt','midRange','postCtrl','offReb','vertical','perDef','speed'],
-      C:  ['intDef','defReb','block','closeShot','strength','offReb','dunk','postCtrl','midRange','passAcc','threePt','vertical','freeThrow']
-    }[builder.pos],
+  if (mode === 'reset') { if (builder.step === 2) renderPotentialStep(); return; }
+  const prio = {
+    balanced: { PG:['threePt','ballHandle','passAcc','speedBall','speed','layup','perDef','midRange','agility','steal','freeThrow','closeShot','dunk'], SG:['threePt','midRange','dunk','layup','ballHandle','perDef','speed','speedBall','agility','steal','passAcc','vertical','freeThrow'], SF:['threePt','dunk','midRange','perDef','layup','speed','defReb','ballHandle','intDef','strength','vertical','steal','passAcc'], PF:['dunk','closeShot','intDef','defReb','block','strength','threePt','midRange','postCtrl','offReb','vertical','perDef','speed'], C:['intDef','defReb','block','closeShot','strength','offReb','dunk','postCtrl','midRange','passAcc','threePt','vertical','freeThrow'] }[builder.pos],
     scorer: ['threePt','midRange','dunk','layup','closeShot','ballHandle','speedBall','speed','freeThrow','vertical','agility','passAcc','postCtrl'],
     twoway: ['perDef','intDef','steal','block','defReb','threePt','dunk','speed','strength','agility','layup','passAcc','ballHandle']
   }[mode];
-
   let rem = POT_BUDGET;
-  for (let i = 0; i < priorities.length && rem > 0; i++) {
-    const id = priorities[i];
-    const cap = builder.caps[id];
+  for (let i = 0; i < prio.length && rem > 0; i++) {
+    const id = prio[i], cap = builder.caps[id];
     const target = clamp(i < 5 ? cap - 2 : i < 9 ? Math.min(cap, 84) : Math.min(cap, 74), 25, cap);
     const add = Math.min(rem, Math.max(0, target - builder.pot[id]));
-    builder.pot[id] += add;
-    rem -= add;
+    builder.pot[id] += add; rem -= add;
   }
-  let guard = 0;
-  while (rem > 0 && guard < 2000) {
-    guard++;
-    for (const a of ATTRS) {
-      if (rem <= 0) break;
-      if (builder.pot[a.id] < builder.caps[a.id]) {
-        builder.pot[a.id]++;
-        rem--;
-      }
-    }
-  }
+  let g = 0;
+  while (rem > 0 && g++ < 2000) for (const a of ATTRS) if (rem > 0 && builder.pot[a.id] < builder.caps[a.id]) { builder.pot[a.id]++; rem--; }
   if (builder.step === 2) renderPotentialStep();
 }
 
 function adjPotential(id, delta) {
-  const a = ATTRS.find(x => x.id === id);
-  const cur = builder.pot[id];
-  const cap = builder.caps[id];
-  const rem = POT_BUDGET - getPotSpent();
-  if (delta > 0) {
-    const add = Math.min(delta, cap - cur, rem);
-    if (add <= 0) return;
-    builder.pot[id] += add;
-  } else {
-    const sub = Math.min(-delta, cur - a.min);
-    if (sub <= 0) return;
-    builder.pot[id] -= sub;
-  }
+  const a = ATTRS.find(x => x.id === id), cur = builder.pot[id], cap = builder.caps[id], rem = POT_BUDGET - getPotSpent();
+  if (delta > 0) builder.pot[id] += Math.min(delta, cap - cur, rem);
+  else builder.pot[id] -= Math.min(-delta, cur - a.min);
   renderPotentialStep();
 }
 
 function renderPotentialStep() {
-  const spent = getPotSpent();
-  const rem = POT_BUDGET - spent;
-  const ovr = calcOvrFromAttrs(builder.pot, builder.pos);
+  const spent = getPotSpent(), rem = POT_BUDGET - spent, ovr = calcOvrFromAttrs(builder.pot, builder.pos);
   const { arch, comps } = getArchetypeAndComps(builder.pot, builder.pos);
-
   document.getElementById('bArchName').textContent = arch;
   document.getElementById('bComps').textContent = `Comp: ${comps.join(' • ')}`;
   document.getElementById('bPotOvr').textContent = ovr;
   document.getElementById('bBudgetTxt').textContent = `Restante: ${rem} pts`;
   document.getElementById('bBudgetBar').style.width = `${clamp((spent / POT_BUDGET) * 100, 0, 100)}%`;
-
   let html = '';
   for (const [catKey, info] of Object.entries(CAT_INFO)) {
     html += `<div class="cat-header ${info.cls}"><span>${info.label}</span><span>Potencial / Tope</span></div>`;
     for (const a of ATTRS.filter(x => x.cat === catKey)) {
-      const val = builder.pot[a.id];
-      const cap = builder.caps[a.id];
-      html += `
-        <div class="attr-row">
-          <div>
-            <div class="attr-name"><span>${a.name}</span><span class="small muted">Max ${cap}</span></div>
-            <div class="attr-bar">
-              <div class="attr-bar-cap" style="width:${cap}%"></div>
-              <div class="attr-bar-cur" style="width:${val}%"></div>
-            </div>
-          </div>
-          <div class="stepper">
-            <button class="step-btn" onclick="adjPotential('${a.id}', -5)" ${val <= a.min ? 'disabled' : ''}>-5</button>
-            <button class="step-btn" onclick="adjPotential('${a.id}', -1)" ${val <= a.min ? 'disabled' : ''}>-</button>
-            <div class="step-val" style="color:${val >= 90 ? 'var(--gold)' : 'var(--text)'};">${val}</div>
-            <button class="step-btn" onclick="adjPotential('${a.id}', 1)" ${val >= cap || rem <= 0 ? 'disabled' : ''}>+</button>
-            <button class="step-btn" onclick="adjPotential('${a.id}', 5)" ${val >= cap || rem <= 0 ? 'disabled' : ''}>+5</button>
-          </div>
-        </div>
-      `;
+      const val = builder.pot[a.id], cap = builder.caps[a.id];
+      html += `<div class="attr-row"><div><div class="attr-name"><span>${a.name}</span><span class="small muted">Max ${cap}</span></div><div class="attr-bar"><div class="attr-bar-cap" style="width:${cap}%"></div><div class="attr-bar-cur" style="width:${val}%"></div></div></div><div class="stepper"><button class="step-btn" onclick="adjPotential('${a.id}',-5)" ${val<=a.min?'disabled':''}>-5</button><button class="step-btn" onclick="adjPotential('${a.id}',-1)" ${val<=a.min?'disabled':''}>-</button><div class="step-val" style="color:${val>=90?'var(--gold)':'var(--text)'};">${val}</div><button class="step-btn" onclick="adjPotential('${a.id}',1)" ${val>=cap||rem<=0?'disabled':''}>+</button><button class="step-btn" onclick="adjPotential('${a.id}',5)" ${val>=cap||rem<=0?'disabled':''}>+5</button></div></div>`;
     }
   }
   document.getElementById('potAttrList').innerHTML = html;
-
-  const badgeHtml = BADGES.map(b => {
-    const v = builder.pot[b.attr];
-    let tier = 0;
-    b.req.forEach((r, idx) => { if (v >= r) tier = idx + 1; });
-    if (!tier) return '';
-    return `<span class="tag tier-${tier}">${b.name} (${TIER_NAMES[tier]})</span>`;
+  document.getElementById('bUnlockBadges').innerHTML = BADGES.map(b => {
+    let tier = 0; b.req.forEach((r, i) => { if (builder.pot[b.attr] >= r) tier = i + 1; });
+    return tier ? `<span class="tag tier-${tier}">${b.name} (${TIER_NAMES[tier]})</span>` : '';
   }).filter(Boolean).join('') || '<span class="muted small">Sube atributos por encima de 72 para desbloquear insignias.</span>';
-  document.getElementById('bUnlockBadges').innerHTML = badgeHtml;
 }
 
 function initStartPointsStep() {
   for (const a of ATTRS) {
-    const p = builder.pot[a.id];
-    const base = clamp(Math.round(a.min + (p - a.min) * 0.42), a.min, Math.min(p, 68));
+    const p = builder.pot[a.id], base = clamp(Math.round(a.min + (p - a.min) * 0.42), a.min, Math.min(p, 68));
     builder.startBase[a.id] = base;
-    if (builder.start[a.id] === undefined || builder.start[a.id] < base || builder.start[a.id] > p) {
-      builder.start[a.id] = base;
-    }
+    if (builder.start[a.id] === undefined || builder.start[a.id] < base || builder.start[a.id] > p) builder.start[a.id] = base;
   }
   if (getStartSpent() > START_FREE_POINTS) resetStartPoints();
   renderStartStep();
 }
-
-function getStartSpent() {
-  return ATTRS.reduce((s, a) => s + ((builder.start[a.id] || builder.startBase[a.id]) - builder.startBase[a.id]), 0);
-}
-
-function resetStartPoints() {
-  for (const a of ATTRS) builder.start[a.id] = builder.startBase[a.id];
-  renderStartStep();
-}
-
+const getStartSpent = () => ATTRS.reduce((s, a) => s + ((builder.start[a.id] || builder.startBase[a.id]) - builder.startBase[a.id]), 0);
+function resetStartPoints() { for (const a of ATTRS) builder.start[a.id] = builder.startBase[a.id]; renderStartStep(); }
 function autoDistributeStart() {
   resetStartPoints();
-  let rem = START_FREE_POINTS;
+  let rem = START_FREE_POINTS, g = 0;
   const sorted = [...ATTRS].sort((a, b) => builder.pot[b.id] - builder.pot[a.id]);
-  let guard = 0;
-  while (rem > 0 && guard < 1000) {
-    guard++;
-    for (let i = 0; i < Math.min(8, sorted.length) && rem > 0; i++) {
-      const a = sorted[i];
-      if (builder.start[a.id] < builder.pot[a.id]) {
-        builder.start[a.id]++;
-        rem--;
-      }
-    }
-  }
+  while (rem > 0 && g++ < 1000) for (let i = 0; i < Math.min(8, sorted.length) && rem > 0; i++) if (builder.start[sorted[i].id] < builder.pot[sorted[i].id]) { builder.start[sorted[i].id]++; rem--; }
   renderStartStep();
 }
-
 function adjStartAttr(id, delta) {
-  const base = builder.startBase[id];
-  const pot = builder.pot[id];
-  const cur = builder.start[id];
-  const rem = START_FREE_POINTS - getStartSpent();
-  if (delta > 0) {
-    const add = Math.min(delta, pot - cur, rem);
-    if (add <= 0) return;
-    builder.start[id] += add;
-  } else {
-    const sub = Math.min(-delta, cur - base);
-    if (sub <= 0) return;
-    builder.start[id] -= sub;
-  }
+  const base = builder.startBase[id], pot = builder.pot[id], cur = builder.start[id], rem = START_FREE_POINTS - getStartSpent();
+  if (delta > 0) builder.start[id] += Math.min(delta, pot - cur, rem);
+  else builder.start[id] -= Math.min(-delta, cur - base);
   renderStartStep();
 }
-
 function renderStartStep() {
-  const spent = getStartSpent();
-  const rem = START_FREE_POINTS - spent;
-  const ovr = calcOvrFromAttrs(builder.start, builder.pos);
-
-  document.getElementById('bStartOvr').textContent = ovr;
+  const spent = getStartSpent(), rem = START_FREE_POINTS - spent;
+  document.getElementById('bStartOvr').textContent = calcOvrFromAttrs(builder.start, builder.pos);
   document.getElementById('bStartPtsTxt').textContent = `${rem} / ${START_FREE_POINTS} disponibles`;
   document.getElementById('bStartPtsBar').style.width = `${clamp((rem / START_FREE_POINTS) * 100, 0, 100)}%`;
-
   let html = '';
   for (const [catKey, info] of Object.entries(CAT_INFO)) {
     html += `<div class="cat-header ${info.cls}"><span>${info.label}</span><span>Actual / Potencial</span></div>`;
     for (const a of ATTRS.filter(x => x.cat === catKey)) {
-      const val = builder.start[a.id];
-      const base = builder.startBase[a.id];
-      const pot = builder.pot[a.id];
-      const added = val - base;
-      html += `
-        <div class="attr-row">
-          <div>
-            <div class="attr-name">
-              <span>${a.name} ${added > 0 ? `<span style="color:var(--cyan);font-size:11px;">(+${added})</span>` : ''}</span>
-              <span class="small muted">Pot ${pot}</span>
-            </div>
-            <div class="attr-bar">
-              <div class="attr-bar-cap" style="width:${pot}%"></div>
-              <div class="attr-bar-cur" style="width:${val}%"></div>
-            </div>
-          </div>
-          <div class="stepper">
-            <button class="step-btn" onclick="adjStartAttr('${a.id}', -1)" ${val <= base ? 'disabled' : ''}>-</button>
-            <div class="step-val" style="color:${added > 0 ? 'var(--cyan)' : 'var(--text)'};">${val}</div>
-            <button class="step-btn" onclick="adjStartAttr('${a.id}', 1)" ${val >= pot || rem <= 0 ? 'disabled' : ''}>+</button>
-            <button class="step-btn" onclick="adjStartAttr('${a.id}', 5)" ${val >= pot || rem <= 0 ? 'disabled' : ''}>+5</button>
-          </div>
-        </div>
-      `;
+      const val = builder.start[a.id], base = builder.startBase[a.id], pot = builder.pot[a.id], added = val - base;
+      html += `<div class="attr-row"><div><div class="attr-name"><span>${a.name} ${added>0?`<span style="color:var(--cyan);font-size:11px;">(+${added})</span>`:''}</span><span class="small muted">Pot ${pot}</span></div><div class="attr-bar"><div class="attr-bar-cap" style="width:${pot}%"></div><div class="attr-bar-cur" style="width:${val}%"></div></div></div><div class="stepper"><button class="step-btn" onclick="adjStartAttr('${a.id}',-1)" ${val<=base?'disabled':''}>-</button><div class="step-val" style="color:${added>0?'var(--cyan)':'var(--text)'};">${val}</div><button class="step-btn" onclick="adjStartAttr('${a.id}',1)" ${val>=pot||rem<=0?'disabled':''}>+</button><button class="step-btn" onclick="adjStartAttr('${a.id}',5)" ${val>=pot||rem<=0?'disabled':''}>+5</button></div></div>`;
     }
   }
   document.getElementById('startAttrList').innerHTML = html;
 }
-
 function goBuilderStep(step) {
   builder.step = step;
   [1, 2, 3].forEach(n => {
     document.getElementById(`builderStep${n}`).classList.toggle('hidden', n !== step);
     const pill = document.getElementById(`bsp${n}`);
     pill.classList.remove('active', 'done');
-    if (n === step) pill.classList.add('active');
-    else if (n < step) pill.classList.add('done');
+    if (n === step) pill.classList.add('active'); else if (n < step) pill.classList.add('done');
   });
   if (step === 2) renderPotentialStep();
   if (step === 3) initStartPointsStep();
@@ -1173,20 +800,14 @@ function goBuilderStep(step) {
 }
 
 /* ============================================================================
-   GAME STATE & CREATION
+   GAME STATE, SEASON & SIMULATION ENGINE
 ============================================================================ */
-let G = null;
-let upgradeCart = {};
-let upgradeSubtab = 'attrs';
+let G = null, upgradeCart = {}, upgradeSubtab = 'attrs', liveState = null;
 
 function relinkTeamRef() {
   if (G && G.season && Array.isArray(G.season.teams) && G.team) {
     const found = G.season.teams.find(t => t.id === G.team.id);
-    if (found) {
-      found.w = Math.max(found.w || 0, G.team.w || 0);
-      found.l = Math.max(found.l || 0, G.team.l || 0);
-      G.team = found;
-    }
+    if (found) { found.w = Math.max(found.w || 0, G.team.w || 0); found.l = Math.max(found.l || 0, G.team.l || 0); G.team = found; }
   }
 }
 
@@ -1196,153 +817,57 @@ function finishBuilder() {
   const num = clamp(parseInt(document.getElementById('bNumber').value, 10) || 7, 0, 99);
   const hand = document.getElementById('bHand').value;
   const { arch, comps } = getArchetypeAndComps(builder.pot, builder.pos);
-
-  const badges = {};
-  BADGES.forEach(b => badges[b.id] = 0);
-
-  const hsTeam = pick(HS_TEAMS);
-  const ovr = calcOvrFromAttrs(builder.start, builder.pos);
-
+  const badges = {}; BADGES.forEach(b => badges[b.id] = 0);
+  const hsTeam = pick(HS_TEAMS), ovr = calcOvrFromAttrs(builder.start, builder.pos);
   G = {
-    version: 3,
-    year: 2027,
-    age: 17,
-    stage: 'HS',
-    pendingAction: null,
-    collegeYear: 0,
-    nbaYear: 0,
-    player: {
-      first, last, num, hand,
-      pos: builder.pos,
-      height: builder.height,
-      weight: builder.weight,
-      wing: builder.wing,
-      arch, comps,
-      attrs: { ...builder.start },
-      pot: { ...builder.pot },
-      badges,
-      vc: 600,
-      badgePts: 1,
-      capBreakers: 0,
-      energy: 100,
-      chemistry: 72,
-      fans: 850,
-      morale: 85,
-      hsRank: clamp(105 - (ovr - 58) * 5 + randInt(-6, 6), 12, 100),
-      mockPick: 65,
-      draftInfo: null,
-      role: 'Titular HS',
-      contract: { team: hsTeam, salary: 0, yearsLeft: 1, vcGame: 95 },
-      endorsements: [],
-      trainedThisWeek: false,
-      injuryGames: 0
-    },
-    team: { id: 'HS_MY', name: hsTeam, rating: 78, conf: 'Nacional' },
-    season: null,
-    playoffs: null,
-    career: {
-      history: [],
-      trophies: [],
-      highs: { pts: 0, reb: 0, ast: 0, stl: 0, blk: 0, tpm: 0 },
-      rings: 0,
-      allStars: 0,
-      mvps: 0
-    },
-    feed: []
+    version: 4, year: 2027, age: 17, stage: 'HS', pendingAction: null, collegeYear: 0, nbaYear: 0,
+    player: { first, last, num, hand, pos: builder.pos, height: builder.height, weight: builder.weight, wing: builder.wing, arch, comps, attrs: { ...builder.start }, pot: { ...builder.pot }, badges, vc: 600, badgePts: 1, capBreakers: 0, energy: 100, chemistry: 72, fans: 850, morale: 85, hsRank: clamp(105 - (ovr - 58) * 5 + randInt(-6, 6), 12, 100), mockPick: 65, draftInfo: null, role: 'Titular HS', contract: { team: hsTeam, salary: 0, yearsLeft: 1, vcGame: 95 }, endorsements: [], trainedThisWeek: false, injuryGames: 0 },
+    team: { id: 'HS_MY', name: hsTeam, rating: 78, conf: 'Nacional' }, season: null, playoffs: null,
+    career: { history: [], trophies: [], highs: { pts: 0, reb: 0, ast: 0, stl: 0, blk: 0, tpm: 0 }, rings: 0, allStars: 0, mvps: 0 }, feed: []
   };
-
   initSeason('HS', hsTeam, 78);
-  addFeed('INICIO DE CARRERA', `Arrancas tu año Senior en ${hsTeam} como #${G.player.hsRank} del país (${ovr} OVR). Tu objetivo: dominar el instituto y recibir ofertas de las mejores universidades.`);
-  saveGame();
-  enterGameScreen();
+  addFeed('INICIO DE CARRERA', `Arrancas tu año Senior en ${hsTeam} como #${G.player.hsRank} del país (${ovr} OVR).`);
+  saveGame(); enterGameScreen();
 }
 
 function initSeason(stage, teamName, teamRating, teamId = null) {
-  G.stage = stage;
-  G.pendingAction = null;
-  G.player.trainedThisWeek = false;
-  let totalGames = stage === 'HS' ? 24 : (stage === 'NBA' ? 82 : 30);
-
+  G.stage = stage; G.pendingAction = null; G.player.trainedThisWeek = false;
+  const totalGames = stage === 'HS' ? 24 : (stage === 'NBA' ? 82 : 30);
   let leagueTeams = [];
   if (stage === 'HS') {
-    leagueTeams = HS_TEAMS.map((n, i) => ({
-      id: n === teamName ? 'MY' : `HS_${i}`,
-      name: n, conf: 'Nacional',
-      rating: n === teamName ? teamRating : randInt(72, 84),
-      w: 0, l: 0
-    }));
+    leagueTeams = HS_TEAMS.map((n, i) => ({ id: n === teamName ? 'MY' : `HS_${i}`, name: n, conf: 'Nacional', rating: n === teamName ? teamRating : randInt(72, 84), w: 0, l: 0 }));
     G.team = leagueTeams.find(t => t.name === teamName);
   } else if (stage === 'NCAA' || stage === 'GLEAGUE') {
-    leagueTeams = COLLEGES.map(c => ({
-      id: c.id, name: c.name, conf: c.conf,
-      rating: c.rating + randInt(-2, 2), w: 0, l: 0
-    }));
+    leagueTeams = COLLEGES.map(c => ({ id: c.id, name: c.name, conf: c.conf, rating: c.rating + randInt(-2, 2), w: 0, l: 0 }));
     G.team = leagueTeams.find(t => t.id === teamId || t.name === teamName) || leagueTeams[0];
-  } else if (stage === 'NBA') {
-    leagueTeams = NBA_TEAMS.map(t => ({
-      ...t, rating: clamp(t.rating + randInt(-3, 3), 72, 94), w: 0, l: 0
-    }));
+  } else {
+    leagueTeams = NBA_TEAMS.map(t => ({ ...t, rating: clamp(t.rating + randInt(-3, 3), 72, 94), w: 0, l: 0 }));
     G.team = leagueTeams.find(t => t.id === teamId || t.name === teamName) || leagueTeams[0];
   }
-
   const others = leagueTeams.filter(t => t.id !== G.team.id);
-  const schedule = [];
-  for (let i = 0; i < totalGames; i++) {
+  const schedule = Array.from({ length: totalGames }, (_, i) => {
     const opp = pick(others);
-    schedule.push({
-      gameNum: i + 1,
-      oppId: opp.id,
-      oppName: opp.name,
-      oppRating: opp.rating,
-      home: Math.random() > 0.5
-    });
-  }
-
-  G.season = {
-    totalGames,
-    played: 0,
-    allStarDone: false,
-    schedule,
-    teams: leagueTeams,
-    stats: { gp: 0, pts: 0, reb: 0, ast: 0, stl: 0, blk: 0, tov: 0, fgm: 0, fga: 0, tpm: 0, tpa: 0, ftm: 0, fta: 0, min: 0 }
-  };
+    return { gameNum: i + 1, oppId: opp.id, oppName: opp.name, oppRating: opp.rating, home: Math.random() > 0.5 };
+  });
+  G.season = { totalGames, played: 0, allStarDone: false, schedule, teams: leagueTeams, stats: { gp: 0, pts: 0, reb: 0, ast: 0, stl: 0, blk: 0, tov: 0, fgm: 0, fga: 0, tpm: 0, tpa: 0, ftm: 0, fta: 0, min: 0 } };
   G.playoffs = null;
 }
 
-function addFeed(tag, text) {
-  G.feed.unshift({ tag, text, time: `${G.year} • ${stageLabel()}` });
-  if (G.feed.length > 25) G.feed.pop();
-}
+const stageLabel = () => G.stage === 'HS' ? 'High School' : (G.stage === 'NCAA' ? `NCAA Año ${G.collegeYear}` : (G.stage === 'GLEAGUE' ? 'G-League Ignite' : (G.stage === 'NBA' ? `NBA Temp. ${G.nbaYear}` : 'Retirado')));
+function addFeed(tag, text) { G.feed.unshift({ tag, text, time: `${G.year} • ${stageLabel()}` }); if (G.feed.length > 25) G.feed.pop(); }
+const getPlayerOvr = () => calcOvrFromAttrs(G.player.attrs, G.player.pos);
+const getBadgeBoost = id => (G.player.badges[id] || 0) * 0.045;
 
-function stageLabel() {
-  if (G.stage === 'HS') return 'High School';
-  if (G.stage === 'NCAA') return `NCAA Año ${G.collegeYear}`;
-  if (G.stage === 'GLEAGUE') return 'G-League Ignite';
-  if (G.stage === 'NBA') return `NBA Temp. ${G.nbaYear}`;
-  return 'Retirado';
-}
-
-/* ============================================================================
-   AUTO-RESCUE & PENDING OFFSEASON GUARD (PREVENTS SOFT-LOCKS)
-============================================================================ */
 function openPendingOffseason() {
   if (!G || G.stage === 'RETIRED') return false;
-
   const stuckAfterRegular = !G.pendingAction && G.season && G.season.played >= G.season.totalGames && !G.playoffs;
   const stuckAfterPlayoffs = !G.pendingAction && G.playoffs && G.playoffs.finished;
-
   if (stuckAfterRegular || stuckAfterPlayoffs) {
     G.playoffs = null;
-    const alreadyLogged = G.career.history.some(h => h.year === G.year && h.stage === stageLabel());
-    if (!alreadyLogged) {
-      concludeSeason(false);
-      return true;
-    } else {
-      G.pendingAction = G.stage === 'HS' ? 'HS_OFFERS' : (G.stage === 'NBA' ? 'NBA_OFFSEASON' : 'COLLEGE_DECISION');
-      saveGame();
-    }
+    if (!G.career.history.some(h => h.year === G.year && h.stage === stageLabel())) { concludeSeason(false); return true; }
+    G.pendingAction = G.stage === 'HS' ? 'HS_OFFERS' : (G.stage === 'NBA' ? 'NBA_OFFSEASON' : 'COLLEGE_DECISION');
+    saveGame();
   }
-
   if (!G.pendingAction) return false;
   if (G.pendingAction === 'HS_OFFERS') openCollegeOffersModal();
   else if (G.pendingAction === 'COLLEGE_DECISION') openCollegeDecisionModal();
@@ -1350,46 +875,36 @@ function openPendingOffseason() {
   return true;
 }
 
-/* ============================================================================
-   SIMULATION ENGINE (REALISTIC BASKETBALL STATS + CLUTCH)
-============================================================================ */
-function getPlayerOvr() {
-  return calcOvrFromAttrs(G.player.attrs, G.player.pos);
-}
-
-function getBadgeBoost(id) {
-  return (G.player.badges[id] || 0) * 0.045;
+function forceSeasonEnd() {
+  G.playoffs = null;
+  if (G.stage === 'NCAA' || G.stage === 'GLEAGUE') { G.pendingAction = 'COLLEGE_DECISION'; saveGame(); openCollegeDecisionModal(); }
+  else if (G.stage === 'HS') { G.pendingAction = 'HS_OFFERS'; saveGame(); openCollegeOffersModal(); }
+  else if (G.stage === 'NBA') { G.pendingAction = 'NBA_OFFSEASON'; saveGame(); openNBAOffseasonModal(); }
 }
 
 function simulateSingleGame(clutchBonus = 0, forcedOpp = null, deferOffseasonModal = false) {
   relinkTeamRef();
-  const p = G.player;
-  const a = p.attrs;
-  const ovr = getPlayerOvr();
-
+  const p = G.player, a = p.attrs, ovr = getPlayerOvr();
   const isPO = !!(G.playoffs && !G.playoffs.finished);
-  const schedGame = forcedOpp || (isPO
-    ? { oppId: G.playoffs.opp.id, oppName: G.playoffs.opp.name, oppRating: G.playoffs.opp.rating, home: G.playoffs.gameNum % 2 === 1 }
-    : G.season.schedule[G.season.played]);
-
+  const schedGame = forcedOpp || (isPO ? { oppId: G.playoffs.opp.id, oppName: G.playoffs.opp.name, oppRating: G.playoffs.opp.rating, home: G.playoffs.gameNum % 2 === 1 } : G.season.schedule[G.season.played]);
   if (!schedGame) return null;
 
   const stageDiff = G.stage === 'HS' ? 62 : (G.stage === 'NCAA' ? 73 : (G.stage === 'GLEAGUE' ? 78 : 83));
   const relSkill = (ovr - stageDiff) / 14;
   const fatigueMult = p.energy < 40 ? 0.84 : (p.energy < 65 ? 0.94 : 1.0);
   const chemMult = 0.92 + (p.chemistry / 100) * 0.14;
-
   let mins = G.stage === 'HS' ? randInt(28, 34) : (G.stage === 'NBA' ? (p.role === 'Sexto Hombre' ? randInt(24, 30) : randInt(32, 39)) : randInt(30, 36));
   if (isPO) mins = clamp(mins + 3, 28, 42);
 
-  const usage = clamp(0.18 + (ovr - 60) * 0.0048 + (p.role === 'Franquicia' ? 0.05 : 0), 0.16, 0.37);
-  const fga = clamp(Math.round((mins * usage * rand(0.75, 1.18)) + clutchBonus * 1.5), 5, 34);
+  // Fórmula actualizada: permite promediar 30-40+ PPG con OVR altos
+  const usage = clamp(0.28 + (ovr - 60) * 0.0065 + (p.role === 'Franquicia' ? 0.08 : 0.04), 0.28, 0.56);
+  const fga = clamp(Math.round((mins * usage * rand(0.9, 1.35)) + clutchBonus * 2), 10, 40);
   const threeShare = clamp((a.threePt - 50) / 85, 0.05, 0.58);
   const tpa = Math.round(fga * threeShare * rand(0.75, 1.25));
   const twoA = Math.max(0, fga - tpa);
 
-  const threePct = clamp(0.24 + (a.threePt - 55) * 0.0043 + getBadgeBoost('limitless') + getBadgeBoost('deadeye') * 0.5 + relSkill * 0.025 + clutchBonus * 0.04, 0.16, 0.54) * fatigueMult;
-  const twoPct = clamp(0.38 + ((a.layup + a.dunk + a.closeShot + a.midRange) / 4 - 55) * 0.0046 + getBadgeBoost('posterizer') + getBadgeBoost('acrobat') + getBadgeBoost('postdom') * 0.5 + relSkill * 0.03 + clutchBonus * 0.04, 0.30, 0.68) * fatigueMult;
+  const threePct = clamp(0.24 + (a.threePt - 55) * 0.0043 + getBadgeBoost('limitless') + getBadgeBoost('deadeye') * 0.5 + relSkill * 0.025 + clutchBonus * 0.04, 0.16, 0.56) * fatigueMult;
+  const twoPct = clamp(0.38 + ((a.layup + a.dunk + a.closeShot + a.midRange) / 4 - 55) * 0.0046 + getBadgeBoost('posterizer') + getBadgeBoost('acrobat') + getBadgeBoost('postdom') * 0.5 + relSkill * 0.03 + clutchBonus * 0.04, 0.30, 0.70) * fatigueMult;
 
   let tpm = 0, twoM = 0;
   for (let i = 0; i < tpa; i++) if (Math.random() < threePct) tpm++;
@@ -1398,608 +913,239 @@ function simulateSingleGame(clutchBonus = 0, forcedOpp = null, deferOffseasonMod
 
   const fta = clamp(Math.round((twoA * 0.32 + (a.dunk + a.strength) / 85) * rand(0.5, 1.45)), 0, 18);
   const ftPct = clamp(0.54 + (a.freeThrow - 50) * 0.0085 + getBadgeBoost('clutch') * 0.4, 0.48, 0.96);
-  let ftm = 0;
-  for (let i = 0; i < fta; i++) if (Math.random() < ftPct) ftm++;
-
+  let ftm = 0; for (let i = 0; i < fta; i++) if (Math.random() < ftPct) ftm++;
   const pts = tpm * 3 + twoM * 2 + ftm;
 
-  const rebSkill = (a.defReb * 0.7 + a.offReb * 0.3 + (p.height - 190) * 0.6);
-  const reb = clamp(Math.round(((rebSkill - 45) / 8.5 + getBadgeBoost('rebound') * 14) * (mins / 34) * rand(0.55, 1.45)), 1, 24);
-
-  const astSkill = (a.passAcc * 0.65 + a.ballHandle * 0.35);
-  const ast = clamp(Math.round(((astSkill - 48) / 9.2 + getBadgeBoost('dimer') * 15) * (mins / 34) * chemMult * rand(0.5, 1.45)), 0, 19);
-
+  const reb = clamp(Math.round((((a.defReb * 0.7 + a.offReb * 0.3 + (p.height - 190) * 0.6) - 45) / 8.5 + getBadgeBoost('rebound') * 14) * (mins / 34) * rand(0.55, 1.45)), 1, 24);
+  const ast = clamp(Math.round((((a.passAcc * 0.65 + a.ballHandle * 0.35) - 48) / 9.2 + getBadgeBoost('dimer') * 15) * (mins / 34) * chemMult * rand(0.5, 1.45)), 0, 19);
   const stl = clamp(Math.round(((a.steal - 55) / 22 + getBadgeBoost('glove') * 6) * rand(0.2, 1.8)), 0, 7);
   const blk = clamp(Math.round(((a.block - 55) / 20 + getBadgeBoost('anchor') * 6) * rand(0.2, 1.8)), 0, 8);
   const tov = clamp(Math.round((usage * 9.5 - (a.ballHandle - 60) * 0.045) * rand(0.4, 1.5)), 0, 7);
 
   const myTeamStr = G.team.rating + (ovr - stageDiff) * 0.42 + (p.chemistry - 70) * 0.08 + (schedGame.home ? 2.2 : -1.2) + clutchBonus * 3.5;
-  const oppStr = schedGame.oppRating;
   const basePts = G.stage === 'HS' ? 68 : (G.stage === 'NCAA' ? 74 : 110);
   let myScore = Math.round(basePts + (myTeamStr - 80) * 0.9 + (pts - 18) * 0.42 + rand(-11, 11));
-  let oppScore = Math.round(basePts + (oppStr - 80) * 0.9 - (getBadgeBoost('clamps') + getBadgeBoost('anchor')) * 12 + rand(-11, 11));
-  if (myScore === oppScore) {
-    if (Math.random() < 0.5 + clutchBonus * 0.25) myScore += randInt(2, 6);
-    else oppScore += randInt(2, 6);
-  }
+  let oppScore = Math.round(basePts + (schedGame.oppRating - 80) * 0.9 - (getBadgeBoost('clamps') + getBadgeBoost('anchor')) * 12 + rand(-11, 11));
+  if (myScore === oppScore) { if (Math.random() < 0.5 + clutchBonus * 0.25) myScore += randInt(2, 6); else oppScore += randInt(2, 6); }
   const win = myScore > oppScore;
 
-  const perfScore = pts * 1.0 + reb * 1.1 + ast * 1.4 + stl * 2.2 + blk * 2.2 - tov * 1.8 - (fga - fgm) * 0.5 + (win ? 5 : 0);
-  let grade = 'C+';
-  if (perfScore >= 40) grade = 'A+';
-  else if (perfScore >= 33) grade = 'A';
-  else if (perfScore >= 27) grade = 'A-';
-  else if (perfScore >= 21) grade = 'B+';
-  else if (perfScore >= 16) grade = 'B';
-  else if (perfScore >= 11) grade = 'B-';
-  else if (perfScore < 5) grade = 'D';
-
+  const perfScore = pts + reb * 1.1 + ast * 1.4 + stl * 2.2 + blk * 2.2 - tov * 1.8 - (fga - fgm) * 0.5 + (win ? 5 : 0);
+  const grade = perfScore >= 40 ? 'A+' : perfScore >= 33 ? 'A' : perfScore >= 27 ? 'A-' : perfScore >= 21 ? 'B+' : perfScore >= 16 ? 'B' : perfScore >= 11 ? 'B-' : perfScore < 5 ? 'D' : 'C+';
   const endVC = p.endorsements.reduce((s, eid) => s + (BRANDS.find(b => b.id === eid)?.vcPerGame || 0), 0);
   const vcEarned = Math.round(p.contract.vcGame + Math.max(0, perfScore * 3.4) + (win ? 45 : 0) + endVC);
   p.vc += vcEarned;
 
   let gainedBadgePt = false;
-  if (perfScore >= 30 && Math.random() < 0.35) { p.badgePts += 1; gainedBadgePt = true; }
-  else if (G.season.played % 6 === 5) { p.badgePts += 1; gainedBadgePt = true; }
-
+  if ((perfScore >= 30 && Math.random() < 0.35) || G.season.played % 6 === 5) { p.badgePts += 1; gainedBadgePt = true; }
   p.energy = clamp(p.energy - randInt(4, 8), 25, 100);
   p.chemistry = clamp(p.chemistry + (win ? 1.5 : -1) + (ast >= 7 ? 1 : 0), 30, 100);
-  const fanGain = Math.round((pts * 18 + (win ? 220 : 40)) * (G.stage === 'NBA' ? 4.5 : (G.stage === 'HS' ? 0.6 : 1.8)));
-  p.fans += fanGain;
+  p.fans += Math.round((pts * 18 + (win ? 220 : 40)) * (G.stage === 'NBA' ? 4.5 : (G.stage === 'HS' ? 0.6 : 1.8)));
 
-  if (G.stage === 'HS') {
-    const delta = (perfScore - 18) * 0.45 + (win ? 1.2 : -0.6);
-    p.hsRank = clamp(Math.round(p.hsRank - delta), 1, 100);
-  } else if (G.stage === 'NCAA' || G.stage === 'GLEAGUE') {
-    const collegeObj = COLLEGES.find(c => c.id === G.team.id);
-    const boost = collegeObj ? collegeObj.draftBoost : 2;
-    const targetPick = clamp(Math.round(62 - (ovr - 66) * 2.4 - (perfScore - 18) * 0.7 - boost), 1, 60);
-    p.mockPick = clamp(Math.round((Number.isFinite(p.mockPick) ? p.mockPick : 40) * 0.7 + targetPick * 0.3), 1, 60);
+  if (G.stage === 'HS') p.hsRank = clamp(Math.round(p.hsRank - ((perfScore - 18) * 0.45 + (win ? 1.2 : -0.6))), 1, 100);
+  else if (G.stage === 'NCAA' || G.stage === 'GLEAGUE') {
+    const boost = COLLEGES.find(c => c.id === G.team.id)?.draftBoost || 2;
+    p.mockPick = clamp(Math.round((Number.isFinite(p.mockPick) ? p.mockPick : 40) * 0.7 + clamp(Math.round(62 - (ovr - 66) * 2.4 - (perfScore - 18) * 0.7 - boost), 1, 60) * 0.3), 1, 60);
   }
 
   const st = G.season.stats;
   if (!isPO) {
-    st.gp++; st.pts += pts; st.reb += reb; st.ast += ast; st.stl += stl; st.blk += blk; st.tov += tov;
-    st.fgm += fgm; st.fga += fga; st.tpm += tpm; st.tpa += tpa; st.ftm += ftm; st.fta += fta; st.min += mins;
+    st.gp++; st.pts += pts; st.reb += reb; st.ast += ast; st.stl += stl; st.blk += blk; st.tov += tov; st.fgm += fgm; st.fga += fga; st.tpm += tpm; st.tpa += tpa; st.ftm += ftm; st.fta += fta; st.min += mins;
     G.season.played++;
     if (win) G.team.w++; else G.team.l++;
-
-    for (const t of G.season.teams) {
-      if (t.id === G.team.id) continue;
-      const winProb = clamp(0.5 + (t.rating - 81) * 0.028, 0.18, 0.84);
-      if (Math.random() < winProb) t.w++; else t.l++;
-    }
+    for (const t of G.season.teams) if (t.id !== G.team.id) { if (Math.random() < clamp(0.5 + (t.rating - 81) * 0.028, 0.18, 0.84)) t.w++; else t.l++; }
   }
-
   const h = G.career.highs;
-  if (pts > h.pts) h.pts = pts;
-  if (reb > h.reb) h.reb = reb;
-  if (ast > h.ast) h.ast = ast;
-  if (stl > h.stl) h.stl = stl;
-  if (blk > h.blk) h.blk = blk;
-  if (tpm > h.tpm) h.tpm = tpm;
-
+  if (pts > h.pts) h.pts = pts; if (reb > h.reb) h.reb = reb; if (ast > h.ast) h.ast = ast; if (stl > h.stl) h.stl = stl; if (blk > h.blk) h.blk = blk; if (tpm > h.tpm) h.tpm = tpm;
   if (G.season.played % 3 === 0) p.trainedThisWeek = false;
 
   const box = { oppName: schedGame.oppName, myScore, oppScore, win, pts, reb, ast, stl, blk, tov, fgm, fga, tpm, tpa, ftm, fta, grade, vcEarned, gainedBadgePt, isPO };
-
-  if (isPO) {
-    handlePlayoffGameResult(box, deferOffseasonModal);
-  } else {
-    if (G.stage === 'NBA' && !G.season.allStarDone && G.season.played >= 50) {
-      G.season.allStarDone = true;
-      checkAllStarSelection();
-    }
-    if (G.season.played >= G.season.totalGames) {
-      startPostseason(deferOffseasonModal);
-    }
+  if (isPO) handlePlayoffGameResult(box, deferOffseasonModal);
+  else {
+    if (G.stage === 'NBA' && !G.season.allStarDone && G.season.played >= 50) { G.season.allStarDone = true; checkAllStarSelection(); }
+    if (G.season.played >= G.season.totalGames) startPostseason(deferOffseasonModal);
   }
-
   return box;
 }
 
 function simGames(n) {
-  if (G.stage === 'RETIRED') return;
-  if (openPendingOffseason()) return;
-  let lastBox = null;
-  let eventTriggered = false;
+  if (G.stage === 'RETIRED' || openPendingOffseason()) return;
+  let lastBox = null, eventTriggered = false;
   for (let i = 0; i < n; i++) {
     if (G.pendingAction || (G.playoffs && G.playoffs.finished)) break;
-    const prevStage = G.stage;
-    const wasPO = !!G.playoffs;
+    const prevStage = G.stage, wasPO = !!G.playoffs;
     lastBox = simulateSingleGame(0, null, true);
-    if (!lastBox) break;
-    if (G.pendingAction || G.stage !== prevStage || (!wasPO && !!G.playoffs)) break;
-    if (i === n - 1 && !G.playoffs && G.season.played < G.season.totalGames && Math.random() < 0.28) {
-      eventTriggered = true;
-    }
+    if (!lastBox || G.pendingAction || G.stage !== prevStage || (!wasPO && !!G.playoffs)) break;
+    if (i === n - 1 && !G.playoffs && G.season.played < G.season.totalGames && Math.random() < 0.28) eventTriggered = true;
   }
-  if (lastBox) {
-    const resTxt = lastBox.win ? 'VICTORIA' : 'DERROTA';
-    addFeed(`${resTxt} ${lastBox.myScore}-${lastBox.oppScore} vs ${lastBox.oppName}`,
-      `${lastBox.pts} PTS • ${lastBox.reb} REB • ${lastBox.ast} AST • Nota ${lastBox.grade} (+${lastBox.vcEarned} VC)${lastBox.gainedBadgePt ? ' • +1 Pt Insignia' : ''}`);
-  }
-  saveGame();
-  renderAll();
-  if (G.pendingAction) {
-    openPendingOffseason();
-  } else if (eventTriggered) {
-    triggerRandomDecision();
-  }
+  if (lastBox) addFeed(`${lastBox.win ? 'VICTORIA' : 'DERROTA'} ${lastBox.myScore}-${lastBox.oppScore} vs ${lastBox.oppName}`, `${lastBox.pts} PTS • ${lastBox.reb} REB • ${lastBox.ast} AST • Nota ${lastBox.grade} (+${lastBox.vcEarned} VC)${lastBox.gainedBadgePt ? ' • +1 Pt Insignia' : ''}`);
+  saveGame(); renderAll();
+  if (G.pendingAction) openPendingOffseason();
+  else if (eventTriggered) triggerRandomDecision();
 }
 
 function simToMilestone() {
-  if (G.stage === 'RETIRED') return;
-  if (openPendingOffseason()) return;
-  if (G.playoffs) {
-    simGames(7);
-    return;
-  }
-  const rem = G.season.totalGames - G.season.played;
-  simGames(Math.max(1, rem));
+  if (G.stage === 'RETIRED' || openPendingOffseason()) return;
+  simGames(G.playoffs ? 7 : Math.max(1, G.season.totalGames - G.season.played));
 }
 
-/* ============================================================================
-   LIVE SIM (QUARTER-BY-QUARTER + CLUTCH DECISIONS)
-============================================================================ */
-let liveState = null;
-
 function openLiveSim() {
-  if (G.stage === 'RETIRED') return;
-  if (openPendingOffseason()) return;
+  if (G.stage === 'RETIRED' || openPendingOffseason()) return;
   const isPO = !!(G.playoffs && !G.playoffs.finished);
-  const sched = isPO
-    ? { oppName: G.playoffs.opp.name, oppRating: G.playoffs.opp.rating }
-    : G.season.schedule[G.season.played];
-  if (!sched) {
-    openPendingOffseason();
-    return;
-  }
-
-  const base = G.stage === 'NBA' ? 27 : 18;
-  const q1m = base + randInt(-6, 7), q1o = base + randInt(-6, 7);
-  const q2m = q1m + base + randInt(-6, 7), q2o = q1o + base + randInt(-6, 7);
-  const q3m = q2m + base + randInt(-5, 6), q3o = q2o + base + randInt(-5, 6);
-
-  const myQ4 = q3m + Math.round(base * 0.72);
-  const oppQ4 = myQ4 + randInt(-2, 3);
-
-  liveState = {
-    oppName: sched.oppName,
-    q: 1,
-    scores: [
-      { m: q1m, o: q1o, log: `1º Cuarto: Salida intensa ante ${sched.oppName}. Encuentras ritmo pronto con tus primeros puntos.` },
-      { m: q2m, o: q2o, log: `Descanso: El rival ajusta su defensa sobre ti, pero el equipo mantiene el pulso.` },
-      { m: q3m, o: q3o, log: `3º Cuarto: Parcial de ida y vuelta. Todo se va a decidir en el último cuarto.` },
-      { m: myQ4, o: oppQ4, log: `Últimos 18 segundos del partido. Tiempo muerto en pista: el entrenador te mira a ti.` }
-    ]
-  };
+  const sched = isPO ? { oppName: G.playoffs.opp.name, oppRating: G.playoffs.opp.rating } : G.season.schedule[G.season.played];
+  if (!sched) { openPendingOffseason(); return; }
+  const b = G.stage === 'NBA' ? 27 : 18;
+  const q1m = b + randInt(-6, 7), q1o = b + randInt(-6, 7), q2m = q1m + b + randInt(-6, 7), q2o = q1o + b + randInt(-6, 7), q3m = q2m + b + randInt(-5, 6), q3o = q2o + b + randInt(-5, 6);
+  const myQ4 = q3m + Math.round(b * 0.72), oppQ4 = myQ4 + randInt(-2, 3);
+  liveState = { oppName: sched.oppName, q: 1, scores: [{ m: q1m, o: q1o, log: `1º Cuarto: Salida intensa ante ${sched.oppName}.` }, { m: q2m, o: q2o, log: `Descanso: El equipo mantiene el pulso.` }, { m: q3m, o: q3o, log: `3º Cuarto: Todo se decide en el último cuarto.` }, { m: myQ4, o: oppQ4, log: `Últimos 18 segundos. El entrenador te mira a ti.` }] };
   renderLiveSimModal();
 }
 
 function renderLiveSimModal() {
-  const s = liveState.scores[liveState.q - 1];
-  const a = G.player.attrs;
-  const isClutch = liveState.q === 4;
-
-  let controls = '';
-  if (!isClutch) {
-    controls = `<button class="btn btn-primary" onclick="advanceLiveQ()">Avanzar al ${liveState.q + 1}º Cuarto →</button>`;
-  } else {
-    const pIso = clamp(Math.round((a.threePt * 0.55 + a.ballHandle * 0.45) - 18), 32, 86);
-    const pDrive = clamp(Math.round((a.dunk * 0.5 + a.layup * 0.5) - 16), 35, 88);
-    const pPass = clamp(Math.round((a.passAcc * 0.7 + G.player.chemistry * 0.3) - 12), 40, 90);
-    const pDef = clamp(Math.round((a.perDef * 0.5 + a.steal * 0.5) - 15), 35, 85);
-
-    controls = `
-      <div class="card-title" style="color:var(--gold); margin-top:10px;">🔥 DECISIÓN CLUTCH (18 seg)</div>
-      <div style="display:grid; gap:8px;">
-        <button class="btn btn-primary" onclick="resolveClutch('iso', ${pIso})">🎯 Aislamiento y paso atrás de 3 (${pIso}% éxito)</button>
-        <button class="btn btn-cyan" onclick="resolveClutch('drive', ${pDrive})">⚡ Penetrar al aro buscando mate/falta (${pDrive}% éxito)</button>
-        <button class="btn btn-dark" onclick="resolveClutch('pass', ${pPass})">🤝 Atraer doble marca y doblar al tirador (${pPass}% éxito)</button>
-        <button class="btn btn-dark" onclick="resolveClutch('def', ${pDef})">🛡️ Pedir emparejamiento defensivo y robar (${pDef}% éxito)</button>
-      </div>
-    `;
-  }
-
-  openModal(`
-    <div class="between" style="margin-bottom:10px;">
-      <span class="tag tag-gold">LIVE SIM • EN DIRECTO</span>
-      <span class="small muted">${G.playoffs ? G.playoffs.roundName : 'Temporada Regular'}</span>
-    </div>
-    <div class="scoreboard">
-      <div>
-        <div class="sb-team">${G.team.name}</div>
-        <div class="sb-score" style="color:var(--gold);">${s.m}</div>
-      </div>
-      <div class="sb-clock">${isClutch ? 'Q4 • 0:18' : 'FIN Q' + liveState.q}</div>
-      <div>
-        <div class="sb-team">${liveState.oppName}</div>
-        <div class="sb-score">${s.o}</div>
-      </div>
-    </div>
-    <div class="feed-item" style="margin-bottom:12px;">${s.log}</div>
-    ${controls}
-  `);
-}
-
-function advanceLiveQ() {
-  liveState.q++;
-  renderLiveSimModal();
+  const s = liveState.scores[liveState.q - 1], a = G.player.attrs, isClutch = liveState.q === 4;
+  let controls = !isClutch ? `<button class="btn btn-primary" onclick="liveState.q++; renderLiveSimModal();">Avanzar al ${liveState.q + 1}º Cuarto →</button>` : `
+    <div class="card-title" style="color:var(--gold); margin-top:10px;">🔥 DECISIÓN CLUTCH (18 seg)</div>
+    <div style="display:grid; gap:8px;">
+      <button class="btn btn-primary" onclick="resolveClutch('iso', ${clamp(Math.round((a.threePt*0.55+a.ballHandle*0.45)-18),32,86)})">🎯 Paso atrás de 3</button>
+      <button class="btn btn-cyan" onclick="resolveClutch('drive', ${clamp(Math.round((a.dunk*0.5+a.layup*0.5)-16),35,88)})">⚡ Penetrar al aro</button>
+      <button class="btn btn-dark" onclick="resolveClutch('pass', ${clamp(Math.round((a.passAcc*0.7+G.player.chemistry*0.3)-12),40,90)})">🤝 Doblar al tirador</button>
+      <button class="btn btn-dark" onclick="resolveClutch('def', ${clamp(Math.round((a.perDef*0.5+a.steal*0.5)-15),35,85)})">🛡️ Robo defensivo</button>
+    </div>`;
+  openModal(`<div class="between" style="margin-bottom:10px;"><span class="tag tag-gold">LIVE SIM</span><span class="small muted">${G.playoffs ? G.playoffs.roundName : 'Temporada Regular'}</span></div><div class="scoreboard"><div><div class="sb-team">${G.team.name}</div><div class="sb-score" style="color:var(--gold);">${s.m}</div></div><div class="sb-clock">${isClutch ? 'Q4 • 0:18' : 'FIN Q' + liveState.q}</div><div><div class="sb-team">${liveState.oppName}</div><div class="sb-score">${s.o}</div></div></div><div class="feed-item" style="margin-bottom:12px;">${s.log}</div>${controls}`);
 }
 
 function resolveClutch(choice, prob) {
-  const success = Math.random() * 100 < prob;
-  const bonus = success ? 2.2 : -1.5;
-  const box = simulateSingleGame(bonus, null, true);
-  if (!box) {
-    closeModal();
-    openPendingOffseason();
-    return;
-  }
-
-  const texts = {
-    iso: success ? '¡CANASTÓN SOBRE LA BOCINA! Paso atrás letal y silencio total en la grada.' : 'El triple toca el aro interior y se sale en el último instante.',
-    drive: success ? '¡2+1 ESPECTACULAR! Atacas el aro sin miedo y rematas con contacto.' : 'Te cierran dos defensores en la pintura y fuerzas un tiro muy difícil.',
-    pass: success ? '¡LECTURA DE VETERANO! Doblas a la esquina y tu compañero clava el tiro decisivo.' : 'El pase es bueno, pero tu compañero falla el tiro abierto.',
-    def: success ? '¡ROBO LIMPIO Y CONTRAATAQUE! Lectura defensiva impecable para sentenciar.' : 'El rival aguanta la presión y anota un tiro punteado.'
-  };
-
-  if (success) {
-    G.player.fans += 1200;
-    G.player.vc += 150;
-    G.player.chemistry = clamp(G.player.chemistry + 3, 0, 100);
-  }
-  addFeed(`LIVE SIM: ${box.win ? 'VICTORIA' : 'DERROTA'} ${box.myScore}-${box.oppScore}`,
-    `${texts[choice]} (${box.pts} PTS, ${box.reb} REB, ${box.ast} AST • Nota ${box.grade})`);
-  saveGame();
-  renderAll();
-
-  openModal(`
-    <div style="text-align:center; margin-bottom:12px;">
-      <span class="tag ${box.win ? 'tag-green' : 'tag-red'}">${box.win ? 'VICTORIA FINAL' : 'DERROTA FINAL'}</span>
-      <h2 class="h2" style="margin-top:8px;">${G.team.name} ${box.myScore} - ${box.oppScore} ${box.oppName}</h2>
-      <p class="muted" style="margin:6px 0 0;">${texts[choice]}</p>
-    </div>
-    <div class="grid4" style="margin-bottom:12px;">
-      <div class="stat-box"><div class="stat-val" style="color:var(--gold);">${box.pts}</div><div class="stat-lbl">PTS</div></div>
-      <div class="stat-box"><div class="stat-val">${box.reb}</div><div class="stat-lbl">REB</div></div>
-      <div class="stat-box"><div class="stat-val">${box.ast}</div><div class="stat-lbl">AST</div></div>
-      <div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${box.grade}</div><div class="stat-lbl">NOTA</div></div>
-    </div>
-    <div class="between small" style="margin-bottom:14px; padding:8px 10px; background:var(--bg3); border-radius:10px;">
-      <span>Tiros: ${box.fgm}/${box.fga} FG • ${box.tpm}/${box.tpa} 3P</span>
-      <strong style="color:var(--gold);">+${box.vcEarned + (success ? 150 : 0)} VC</strong>
-    </div>
-    <button class="btn btn-primary" onclick="finishLiveSimModal()">${G.pendingAction ? 'Ir a decisión de temporada →' : 'Continuar'}</button>
-  `);
+  const ok = Math.random() * 100 < prob;
+  const box = simulateSingleGame(ok ? 2.2 : -1.5, null, true);
+  if (!box) { closeModal(); openPendingOffseason(); return; }
+  const txt = ok ? '¡JUGADA DECISIVA! Cierras el partido como una estrella.' : 'No entró en el último instante.';
+  if (ok) { G.player.fans += 1200; G.player.vc += 150; G.player.chemistry = clamp(G.player.chemistry + 3, 0, 100); }
+  addFeed(`LIVE SIM: ${box.win ? 'VICTORIA' : 'DERROTA'} ${box.myScore}-${box.oppScore}`, `${txt} (${box.pts} PTS, ${box.reb} REB, ${box.ast} AST)`);
+  saveGame(); renderAll();
+  openModal(`<div style="text-align:center;margin-bottom:12px;"><span class="tag ${box.win?'tag-green':'tag-red'}">${box.win?'VICTORIA FINAL':'DERROTA FINAL'}</span><h2 class="h2" style="margin-top:8px;">${G.team.name} ${box.myScore} - ${box.oppScore} ${box.oppName}</h2><p class="muted">${txt}</p></div><div class="grid4" style="margin-bottom:12px;"><div class="stat-box"><div class="stat-val" style="color:var(--gold);">${box.pts}</div><div class="stat-lbl">PTS</div></div><div class="stat-box"><div class="stat-val">${box.reb}</div><div class="stat-lbl">REB</div></div><div class="stat-box"><div class="stat-val">${box.ast}</div><div class="stat-lbl">AST</div></div><div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${box.grade}</div><div class="stat-lbl">NOTA</div></div></div><button class="btn btn-primary" onclick="closeModal(); if(G.pendingAction) openPendingOffseason();">${G.pendingAction ? 'Ir a decisión de temporada →' : 'Continuar'}</button>`);
 }
 
-function finishLiveSimModal() {
-  closeModal();
-  if (G && G.pendingAction) {
-    openPendingOffseason();
-  }
-}
-
-/* ============================================================================
-   POSTSEASON, AWARDS, COLLEGE OFFERS, DRAFT & FREE AGENCY
-============================================================================ */
 function checkAllStarSelection() {
-  const st = G.season.stats;
-  const ppg = st.pts / Math.max(1, st.gp);
-  const ovr = getPlayerOvr();
-  if (ovr >= 85 || ppg >= 21.5) {
-    G.career.allStars++;
-    G.career.trophies.push(`⭐ All-Star NBA (${G.year})`);
-    G.player.vc += 1000;
-    G.player.capBreakers += 1;
-    addFeed('ALL-STAR NBA', `¡Seleccionado para el All-Star Game ${G.year}! Desbloqueas +1 Cap Breaker y +1,000 VC.`);
-    showToast('⭐ ¡Eres All-Star NBA! +1 Cap Breaker');
+  const st = G.season.stats, ppg = st.pts / Math.max(1, st.gp);
+  if (getPlayerOvr() >= 85 || ppg >= 21.5) {
+    G.career.allStars++; G.career.trophies.push(`⭐ All-Star NBA (${G.year})`);
+    G.player.vc += 1000; G.player.capBreakers += 1;
+    addFeed('ALL-STAR NBA', `¡Seleccionado para el All-Star ${G.year}! +1 Cap Breaker y +1,000 VC.`);
+    showToast('⭐ ¡All-Star NBA! +1 Cap Breaker');
   }
 }
 
 function startPostseason(deferModal = false) {
   const rank = getTeamRank();
-  const maxSeeds = 8;
-  const madePlayoffs = rank <= maxSeeds;
-
-  if (!madePlayoffs) {
-    addFeed('FIN DE TEMPORADA', `Tu equipo terminó #${rank} y se queda fuera de Playoffs.`);
-    concludeSeason(false, deferModal);
-    return;
-  }
-
+  if (rank > 8) { addFeed('FIN DE TEMPORADA', `Terminaste #${rank}, fuera de Playoffs.`); concludeSeason(false, deferModal); return; }
   const others = G.season.teams.filter(t => t.id !== G.team.id).sort((a, b) => b.w - a.w);
   const bestOf = G.stage === 'NBA' ? 7 : 1;
-  const rounds = G.stage === 'HS'
-    ? ['Cuartos Estatales', 'Semifinal Estatal', 'Final Estatal']
-    : (G.stage === 'NCAA' ? ['Sweet 16', 'Elite Eight', 'Final Four', 'Final Nacional NCAA']
-    : (G.stage === 'GLEAGUE' ? ['Semifinal G-League', 'Final G-League']
-    : ['1ª Ronda Playoffs', 'Semifinales Conf.', 'Finales de Conferencia', 'FINALES NBA']));
-
-  G.playoffs = {
-    roundIdx: 0,
-    rounds,
-    roundName: rounds[0],
-    bestOf,
-    winsNeeded: Math.ceil(bestOf / 2),
-    myW: 0, oppW: 0, gameNum: 1,
-    opp: others[clamp(others.length - 1 - rank, 0, others.length - 1)] || others[0],
-    finished: false
-  };
-  addFeed('PLAYOFFS ACTIVADOS', `¡Clasificados! Arranca ${G.playoffs.roundName} frente a ${G.playoffs.opp.name}.`);
+  const rounds = G.stage === 'HS' ? ['Cuartos Estatales', 'Semifinal Estatal', 'Final Estatal'] : (G.stage === 'NCAA' ? ['Sweet 16', 'Elite Eight', 'Final Four', 'Final Nacional NCAA'] : (G.stage === 'GLEAGUE' ? ['Semifinal G-League', 'Final G-League'] : ['1ª Ronda Playoffs', 'Semifinales Conf.', 'Finales Conf.', 'FINALES NBA']));
+  G.playoffs = { roundIdx: 0, rounds, roundName: rounds[0], bestOf, winsNeeded: Math.ceil(bestOf / 2), myW: 0, oppW: 0, gameNum: 1, opp: others[clamp(others.length - 1 - rank, 0, others.length - 1)] || others[0], finished: false };
+  addFeed('PLAYOFFS', `¡Clasificados! Arranca ${G.playoffs.roundName} vs ${G.playoffs.opp.name}.`);
 }
 
 function handlePlayoffGameResult(box, deferModal = false) {
   const po = G.playoffs;
-  if (box.win) po.myW++; else po.oppW++;
-  po.gameNum++;
-
+  if (box.win) po.myW++; else po.oppW++; po.gameNum++;
   if (po.myW >= po.winsNeeded) {
     if (po.roundIdx + 1 >= po.rounds.length) {
       po.finished = true;
-      const titleName = G.stage === 'HS' ? `🏆 Campeón Estatal HS (${G.year})`
-        : (G.stage === 'NCAA' ? `🏆 Campeón March Madness (${G.year})`
-        : (G.stage === 'GLEAGUE' ? `🏆 Campeón G-League (${G.year})` : `💍 Anillo NBA + Finals MVP (${G.year})`));
-      G.career.trophies.push(titleName);
-      if (G.stage === 'NBA') G.career.rings++;
-      G.player.vc += G.stage === 'NBA' ? 2500 : 1000;
-      G.player.capBreakers += 1;
-      addFeed('¡CAMPEONES!', `Conquistas ${titleName}. Recibes +1 Cap Breaker y prima de campeón.`);
+      const tName = G.stage === 'HS' ? `🏆 Campeón Estatal HS (${G.year})` : (G.stage === 'NCAA' ? `🏆 Campeón NCAA (${G.year})` : (G.stage === 'GLEAGUE' ? `🏆 Campeón G-League (${G.year})` : `💍 Anillo NBA (${G.year})`));
+      G.career.trophies.push(tName); if (G.stage === 'NBA') G.career.rings++;
+      G.player.vc += G.stage === 'NBA' ? 2500 : 1000; G.player.capBreakers += 1;
+      addFeed('¡CAMPEONES!', `Conquistas ${tName}. +1 Cap Breaker.`);
       concludeSeason(true, deferModal);
     } else {
-      po.roundIdx++;
-      po.roundName = po.rounds[po.roundIdx];
-      po.myW = 0; po.oppW = 0; po.gameNum = 1;
-      const topOpps = G.season.teams.filter(t => t.id !== G.team.id).sort((a, b) => b.rating - a.rating);
-      po.opp = topOpps[Math.min(po.roundIdx, topOpps.length - 1)];
-      addFeed('AVANZAS DE RONDA', `Superas la eliminatoria. Siguiente rival en ${po.roundName}: ${po.opp.name}.`);
+      po.roundIdx++; po.roundName = po.rounds[po.roundIdx]; po.myW = 0; po.oppW = 0; po.gameNum = 1;
+      const top = G.season.teams.filter(t => t.id !== G.team.id).sort((a, b) => b.rating - a.rating);
+      po.opp = top[Math.min(po.roundIdx, top.length - 1)];
     }
   } else if (po.oppW >= po.winsNeeded) {
-    po.finished = true;
-    addFeed('ELIMINADO EN PLAYOFFS', `${po.opp.name} te elimina en ${po.roundName}.`);
-    concludeSeason(false, deferModal);
+    po.finished = true; addFeed('ELIMINADO', `${po.opp.name} te elimina en ${po.roundName}.`); concludeSeason(false, deferModal);
   }
 }
 
 function concludeSeason(wonTitle, deferModal = false) {
-  const st = G.season.stats;
-  const gp = Math.max(1, st.gp);
-  const ppg = +(st.pts / gp).toFixed(1);
-  const rpg = +(st.reb / gp).toFixed(1);
-  const apg = +(st.ast / gp).toFixed(1);
-  const fgPct = st.fga ? Math.round((st.fgm / st.fga) * 100) : 0;
-
+  const st = G.season.stats, gp = Math.max(1, st.gp);
+  const ppg = +(st.pts / gp).toFixed(1), rpg = +(st.reb / gp).toFixed(1), apg = +(st.ast / gp).toFixed(1);
   const awards = [];
-  if (G.stage === 'HS' && G.player.hsRank <= 20) {
-    awards.push("McDonald's All-American");
-    G.career.trophies.push(`🍔 McDonald's All-American (${G.year})`);
-  }
-  if (G.stage === 'NCAA' && ppg >= 19) {
-    awards.push('All-American NCAA');
-    G.career.trophies.push(`🎓 1st Team All-American (${G.year})`);
-  }
+  if (G.stage === 'HS' && G.player.hsRank <= 20) { awards.push("McDonald's AA"); G.career.trophies.push(`🍔 McDonald's All-American (${G.year})`); }
+  if (G.stage === 'NCAA' && ppg >= 19) { awards.push('All-American'); G.career.trophies.push(`🎓 1st Team All-American (${G.year})`); }
   if (G.stage === 'NBA') {
-    if (G.nbaYear === 1 && ppg >= 15) {
-      awards.push('ROY');
-      G.career.trophies.push(`🌟 Rookie del Año NBA (${G.year})`);
-      G.player.vc += 1000;
-    }
-    if (ppg >= 27.5 && G.team.w >= 48) {
-      awards.push('MVP');
-      G.career.mvps++;
-      G.career.trophies.push(`👑 MVP de la NBA (${G.year})`);
-      G.player.capBreakers += 1;
-      G.player.vc += 2000;
-    }
-    if ((st.stl + st.blk) / gp >= 3.4) {
-      awards.push('DPOY');
-      G.career.trophies.push(`🛡️ DPOY NBA (${G.year})`);
-    }
+    if (G.nbaYear === 1 && ppg >= 15) { awards.push('ROY'); G.career.trophies.push(`🌟 Rookie del Año (${G.year})`); G.player.vc += 1000; }
+    // MVP ajustado a 24.5 PPG y 42 victorias
+    if (ppg >= 24.5 && G.team.w >= 42) { awards.push('MVP'); G.career.mvps++; G.career.trophies.push(`👑 MVP NBA (${G.year})`); G.player.capBreakers += 1; G.player.vc += 2000; }
+    if ((st.stl + st.blk) / gp >= 3.4) { awards.push('DPOY'); G.career.trophies.push(`🛡️ DPOY NBA (${G.year})`); }
   }
-
-  G.career.history.push({
-    year: G.year,
-    age: G.age,
-    stage: stageLabel(),
-    team: G.team.name,
-    ovr: getPlayerOvr(),
-    gp, ppg, rpg, apg, fgPct,
-    record: `${G.team.w}-${G.team.l}`,
-    note: wonTitle ? '🏆 Campeón' : (awards.join(', ') || '-')
-  });
-
+  G.career.history.push({ year: G.year, age: G.age, stage: stageLabel(), team: G.team.name, ovr: getPlayerOvr(), gp, ppg, rpg, apg, record: `${G.team.w}-${G.team.l}`, note: wonTitle ? '🏆 Campeón' : (awards.join(', ') || '-') });
   G.playoffs = null;
   if (G.stage === 'HS') G.pendingAction = 'HS_OFFERS';
   else if (G.stage === 'NCAA' || G.stage === 'GLEAGUE') G.pendingAction = 'COLLEGE_DECISION';
-  else if (G.stage === 'NBA') {
-    G.player.contract.yearsLeft = Math.max(0, G.player.contract.yearsLeft - 1);
-    G.pendingAction = 'NBA_OFFSEASON';
-  }
-
-  saveGame();
-  if (!deferModal) openPendingOffseason();
+  else if (G.stage === 'NBA') { G.player.contract.yearsLeft = Math.max(0, G.player.contract.yearsLeft - 1); G.pendingAction = 'NBA_OFFSEASON'; }
+  saveGame(); if (!deferModal) openPendingOffseason();
 }
 
 function openCollegeOffersModal() {
   const rank = G.player.hsRank;
-  const eligible = COLLEGES.filter(c => c.prestige <= (104 - rank * 0.25) || c.prestige <= 84);
-  const offers = eligible.sort((a, b) => b.prestige - a.prestige).slice(0, 6);
-  const stars = rank <= 15 ? '⭐⭐⭐⭐⭐ (5 Estrellas)' : (rank <= 50 ? '⭐⭐⭐⭐ (4 Estrellas)' : '⭐⭐⭐ (3 Estrellas)');
-
-  openModal(`
-    <span class="tag tag-gold">FIN DE HIGH SCHOOL</span>
-    <h2 class="h2" style="margin-top:8px;">Elige tu siguiente paso</h2>
-    <p class="muted">Terminaste #${rank} del ranking nacional • ${stars}. Estas universidades (y G-League Ignite) te han enviado oferta oficial:</p>
-    <div style="display:grid; gap:8px; margin-top:12px;">
-      ${offers.map(c => `
-        <button class="btn btn-dark" style="justify-content:space-between; text-align:left;" onclick="commitToCollege('${c.id}')">
-          <div>
-            <div style="font-weight:900;">${c.name}</div>
-            <div class="small muted">${c.conf} • Prestigio ${c.prestige} • Boost Draft +${c.draftBoost}</div>
-          </div>
-          <span class="tag ${c.isPro ? 'tag-purple' : 'tag-cyan'}">${c.isPro ? 'Pro / +VC' : 'Beca'}</span>
-        </button>
-      `).join('')}
-    </div>
-  `);
+  const offers = COLLEGES.filter(c => c.prestige <= (104 - rank * 0.25) || c.prestige <= 84).sort((a, b) => b.prestige - a.prestige).slice(0, 6);
+  openModal(`<span class="tag tag-gold">FIN DE HIGH SCHOOL</span><h2 class="h2" style="margin-top:8px;">Elige tu siguiente paso</h2><p class="muted">Ranking nacional #${rank}. Ofertas recibidas:</p><div style="display:grid; gap:8px; margin-top:12px;">${offers.map(c => `<button class="btn btn-dark" style="justify-content:space-between;text-align:left;" onclick="commitToCollege('${c.id}')"><div><div style="font-weight:900;">${c.name}</div><div class="small muted">${c.conf} • Prestigio ${c.prestige}</div></div><span class="tag ${c.isPro?'tag-purple':'tag-cyan'}">${c.isPro?'Pro':'Beca'}</span></button>`).join('')}</div>`);
 }
-
-function commitToCollege(collegeId) {
-  const c = COLLEGES.find(x => x.id === collegeId);
-  G.year++; G.age++;
-  G.collegeYear = 1;
-  G.player.role = 'Titular';
+function commitToCollege(id) {
+  const c = COLLEGES.find(x => x.id === id);
+  G.year++; G.age++; G.collegeYear = 1; G.player.role = 'Titular';
   G.player.contract = { team: c.name, salary: c.isPro ? 0.5 : 0, yearsLeft: 1, vcGame: c.isPro ? 180 : 120 };
-  G.player.mockPick = clamp(Math.round(58 - (getPlayerOvr() - 65) * 2.2 - c.draftBoost), 1, 60);
-  G.player.energy = 100;
+  G.player.mockPick = clamp(Math.round(58 - (getPlayerOvr() - 65) * 2.2 - c.draftBoost), 1, 60); G.player.energy = 100;
   initSeason(c.isPro ? 'GLEAGUE' : 'NCAA', c.name, c.rating, c.id);
-  addFeed('COMPROMISO OFICIAL', `¡Te unes a ${c.name}! Tu proyección inicial de Draft es el Pick #${G.player.mockPick}.`);
-  saveGame();
-  closeModal();
-  renderAll();
+  addFeed('COMPROMISO', `Te unes a ${c.name}. Mock Draft inicial #${G.player.mockPick}.`);
+  saveGame(); closeModal(); renderAll();
 }
-
 function openCollegeDecisionModal() {
-  const pick = Number.isFinite(G.player.mockPick) ? G.player.mockPick : 40;
-  const isGLeague = G.stage === 'GLEAGUE';
-  openModal(`
-    <span class="tag tag-cyan">FIN DE TEMPORADA ${stageLabel()}</span>
-    <h2 class="h2" style="margin-top:8px;">¿Declararte al Draft de la NBA?</h2>
-    <p class="muted">Tu proyección actual (Mock Draft) es el <strong>Pick #${pick}</strong>. ${pick <= 14 ? '¡Eres proyección de Lotería!' : (pick <= 30 ? 'Proyección de Primera Ronda.' : 'Podrías mejorar tu stock otro año.')}</p>
-    <div style="display:grid; gap:8px; margin-top:12px;">
-      <button class="btn btn-primary" onclick="enterNBADraft()">🏀 Declararme al Draft NBA ${G.year}</button>
-      ${!isGLeague && G.collegeYear < 4 ? `<button class="btn btn-dark" onclick="stayInCollege()">🎓 Quedarme en ${G.team.name} (Año ${G.collegeYear + 1})</button>` : ''}
-    </div>
-  `);
+  const pickNum = Number.isFinite(G.player.mockPick) ? G.player.mockPick : 40;
+  openModal(`<span class="tag tag-cyan">FIN DE TEMPORADA ${stageLabel()}</span><h2 class="h2" style="margin-top:8px;">¿Declararte al Draft de la NBA?</h2><p class="muted">Proyección Mock Draft: <strong>Pick #${pickNum}</strong>.</p><div style="display:grid; gap:8px; margin-top:12px;"><button class="btn btn-primary" onclick="enterNBADraft()">🏀 Declararme al Draft NBA ${G.year}</button>${G.stage !== 'GLEAGUE' && G.collegeYear < 4 ? `<button class="btn btn-dark" onclick="stayInCollege()">🎓 Quedarme en ${G.team.name} (Año ${G.collegeYear + 1})</button>` : ''}</div>`);
 }
-
 function stayInCollege() {
-  const c = COLLEGES.find(x => x.id === G.team.id) || { name: G.team.name, rating: G.team.rating, id: G.team.id };
-  G.year++; G.age++;
-  G.collegeYear++;
-  G.player.energy = 100;
-  G.player.vc += 500;
-  G.player.badgePts += 1;
-  initSeason('NCAA', c.name, c.rating, c.id);
-  addFeed('VUELVES A LA UNIVERSIDAD', `Regresas para tu Año ${G.collegeYear} en ${c.name} con el objetivo de subir al Top 5 del Draft. (+500 VC, +1 Pt Insignia)`);
-  saveGame();
-  closeModal();
-  renderAll();
+  G.year++; G.age++; G.collegeYear++; G.player.energy = 100; G.player.vc += 500; G.player.badgePts += 1;
+  initSeason('NCAA', G.team.name, G.team.rating, G.team.id);
+  addFeed('REGRESO NCAA', `Vuelves para tu Año ${G.collegeYear} en ${G.team.name}. (+500 VC, +1 Pt Insignia)`);
+  saveGame(); closeModal(); renderAll();
 }
-
 function enterNBADraft() {
   const pickNum = clamp(Math.round((G.player.mockPick || 30) + randInt(-4, 4)), 1, 60);
-  const lotteryTeams = [...NBA_TEAMS].sort((a, b) => a.rating - b.rating);
-  const teamIdx = clamp(Math.floor(((pickNum - 1) / 60) * lotteryTeams.length), 0, lotteryTeams.length - 1);
-  const draftedTeam = lotteryTeams[teamIdx];
-
-  const isTop5 = pickNum <= 5;
-  const salary = isTop5 ? +(12.5 - pickNum * 0.9).toFixed(1) : (pickNum <= 14 ? +(6.5 - (pickNum - 5) * 0.35).toFixed(1) : (pickNum <= 30 ? 2.6 : 1.2));
-  const vcGame = isTop5 ? 360 : (pickNum <= 14 ? 300 : (pickNum <= 30 ? 250 : 210));
-
-  G.year++; G.age++;
-  G.nbaYear = 1;
-  G.player.draftInfo = { year: G.year, pick: pickNum, team: draftedTeam.name };
+  const lottery = [...NBA_TEAMS].sort((a, b) => a.rating - b.rating);
+  const team = lottery[clamp(Math.floor(((pickNum - 1) / 60) * lottery.length), 0, lottery.length - 1)];
+  const top5 = pickNum <= 5, sal = top5 ? +(12.5 - pickNum * 0.9).toFixed(1) : (pickNum <= 14 ? 5.2 : 2.5);
+  const vcG = top5 ? 360 : (pickNum <= 14 ? 300 : 250);
+  G.year++; G.age++; G.nbaYear = 1; G.player.draftInfo = { year: G.year, pick: pickNum, team: team.name };
   G.player.role = pickNum <= 14 ? 'Titular' : 'Sexto Hombre';
-  G.player.contract = { team: draftedTeam.name, salary, yearsLeft: pickNum <= 30 ? 3 : 2, vcGame };
-  G.player.vc += isTop5 ? 1500 : 800;
-  G.player.energy = 100;
-  G.player.fans += isTop5 ? 25000 : 10000;
-
-  initSeason('NBA', draftedTeam.name, draftedTeam.rating, draftedTeam.id);
-  addFeed(`DRAFT NBA ${G.year} — PICK #${pickNum}`, `¡${draftedTeam.name} te seleccionan en el puesto #${pickNum}! Contrato rookie de ${fmtMoney(salary)}/año.`);
+  G.player.contract = { team: team.name, salary: sal, yearsLeft: pickNum <= 30 ? 3 : 2, vcGame: vcG };
+  G.player.vc += top5 ? 1500 : 800; G.player.energy = 100; G.player.fans += top5 ? 25000 : 10000;
+  initSeason('NBA', team.name, team.rating, team.id);
+  addFeed(`DRAFT NBA ${G.year}`, `¡Pick #${pickNum} por ${team.name}!`);
   saveGame();
-
-  openModal(`
-    <div style="text-align:center;">
-      <span class="tag tag-gold">NOCHE DEL DRAFT NBA ${G.year}</span>
-      <h1 class="h1" style="margin-top:10px; color:var(--gold);">PICK #${pickNum}</h1>
-      <h2 class="h2">${draftedTeam.name}</h2>
-      <p class="muted">Contrato rookie: <strong>${fmtMoney(salary)}/año</strong> (${G.player.contract.yearsLeft} años) • ${vcGame} VC/partido</p>
-      <p class="small" style="color:var(--cyan);">Bono de bienvenida: +${isTop5 ? 1500 : 800} VC y +${isTop5 ? '25K' : '10K'} fans</p>
-      <button class="btn btn-primary" style="margin-top:12px;" onclick="closeModal(); renderAll();">🏀 Comenzar Temporada Rookie</button>
-    </div>
-  `);
+  openModal(`<div style="text-align:center;"><span class="tag tag-gold">NOCHE DEL DRAFT NBA ${G.year}</span><h1 class="h1" style="margin-top:10px;color:var(--gold);">PICK #${pickNum}</h1><h2 class="h2">${team.name}</h2><p class="muted">${fmtMoney(sal)}/año • ${vcG} VC/PJ</p><button class="btn btn-primary" style="margin-top:12px;" onclick="closeModal(); renderAll();">🏀 Comenzar Temporada Rookie</button></div>`);
 }
-
 function openNBAOffseasonModal() {
-  const needsContract = G.player.contract.yearsLeft <= 0;
-  if (!needsContract) {
-    openModal(`
-      <span class="tag tag-gold">OFFSEASON NBA ${G.year}</span>
-      <h2 class="h2" style="margin-top:8px;">Preparando la Temporada ${G.nbaYear + 1}</h2>
-      <p class="muted">Tienes ${G.player.contract.yearsLeft} año(s) restante(s) con <strong>${G.team.name}</strong> (${fmtMoney(G.player.contract.salary)}/año).</p>
-      <button class="btn btn-primary" style="margin-top:12px;" onclick="startNextNBASeason(null)">Continuar en ${G.team.name} →</button>
-    `);
+  if (G.player.contract.yearsLeft > 0) {
+    openModal(`<span class="tag tag-gold">OFFSEASON NBA ${G.year}</span><h2 class="h2" style="margin-top:8px;">Temporada ${G.nbaYear + 1}</h2><p class="muted">${G.player.contract.yearsLeft} año(s) restante(s) con ${G.team.name}.</p><button class="btn btn-primary" style="margin-top:12px;" onclick="startNextNBASeason(null)">Continuar →</button>`);
     return;
   }
-
-  const ovr = getPlayerOvr();
-  const maxSal = ovr >= 90 ? 52.0 : (ovr >= 85 ? 36.0 : (ovr >= 80 ? 22.0 : 12.0));
-  const curOffer = { team: G.team, salary: +(maxSal * rand(0.95, 1.05)).toFixed(1), years: 4, vcGame: Math.round(250 + (ovr - 70) * 14) };
-  const otherTeams = [...NBA_TEAMS].filter(t => t.id !== G.team.id).sort(() => Math.random() - 0.5).slice(0, 3);
-  const offers = [curOffer, ...otherTeams.map(t => ({
-    team: t,
-    salary: +(maxSal * rand(0.85, 1.08)).toFixed(1),
-    years: randInt(2, 4),
-    vcGame: Math.round(240 + (ovr - 70) * 14)
-  }))];
-
-  openModal(`
-    <span class="tag tag-gold">AGENCIA LIBRE NBA ${G.year}</span>
-    <h2 class="h2" style="margin-top:8px;">Elige tu nuevo contrato</h2>
-    <p class="muted">Eres agente libre (${ovr} OVR). Evalúa el proyecto deportivo y el salario:</p>
-    <div style="display:grid; gap:8px; margin-top:12px;">
-      ${offers.map(o => `
-        <button class="btn btn-dark" style="justify-content:space-between; text-align:left;" onclick='signFreeAgency(${JSON.stringify({id:o.team.id, name:o.team.name, rating:o.team.rating, salary:o.salary, years:o.years, vcGame:o.vcGame})})'>
-          <div>
-            <div style="font-weight:900;">${o.team.name} ${o.team.id === G.team.id ? '<span class="tag tag-cyan">Renovación</span>' : ''}</div>
-            <div class="small muted">Rating equipo: ${o.team.rating} • ${o.years} años • ${o.vcGame} VC/PJ</div>
-          </div>
-          <strong style="color:var(--gold);">${fmtMoney(o.salary)}/a</strong>
-        </button>
-      `).join('')}
-    </div>
-  `);
+  const ovr = getPlayerOvr(), maxSal = ovr >= 90 ? 52 : (ovr >= 85 ? 36 : (ovr >= 80 ? 22 : 12));
+  const opts = [G.team, ...NBA_TEAMS.filter(t => t.id !== G.team.id).sort(() => Math.random() - 0.5).slice(0, 3)].map(t => ({ id: t.id, name: t.name, rating: t.rating, salary: +(maxSal * rand(0.9, 1.08)).toFixed(1), years: randInt(2, 4), vcGame: Math.round(250 + (ovr - 70) * 14) }));
+  openModal(`<span class="tag tag-gold">AGENCIA LIBRE ${G.year}</span><h2 class="h2" style="margin-top:8px;">Elige tu contrato</h2><div style="display:grid;gap:8px;margin-top:12px;">${opts.map(o => `<button class="btn btn-dark" style="justify-content:space-between;text-align:left;" onclick='signFreeAgency(${JSON.stringify(o)})'><div><div style="font-weight:900;">${o.name}</div><div class="small muted">${o.years} años • ${o.vcGame} VC/PJ</div></div><strong style="color:var(--gold);">${fmtMoney(o.salary)}/a</strong></button>`).join('')}</div>`);
 }
-
-function signFreeAgency(offer) {
-  G.player.contract = { team: offer.name, salary: offer.salary, yearsLeft: offer.years, vcGame: offer.vcGame };
-  addFeed('AGENCIA LIBRE', `Firmas con ${offer.name} por ${offer.years} años y ${fmtMoney(offer.salary)}/año.`);
-  startNextNBASeason(offer.team || offer);
-}
-
-function startNextNBASeason(newTeamObj) {
-  G.year++; G.age++;
-  G.nbaYear++;
-  G.player.energy = 100;
-  G.player.vc += 500;
-  const ovr = getPlayerOvr();
-  G.player.role = ovr >= 88 ? 'Franquicia' : (ovr >= 78 ? 'Titular' : 'Sexto Hombre');
-
-  const t = newTeamObj ? { id: newTeamObj.id, name: newTeamObj.name, rating: newTeamObj.rating } : { id: G.team.id, name: G.team.name, rating: G.team.rating };
+function signFreeAgency(o) { G.player.contract = { team: o.name, salary: o.salary, yearsLeft: o.years, vcGame: o.vcGame }; startNextNBASeason(o); }
+function startNextNBASeason(newT) {
+  G.year++; G.age++; G.nbaYear++; G.player.energy = 100; G.player.vc += 500;
+  const ovr = getPlayerOvr(); G.player.role = ovr >= 88 ? 'Franquicia' : (ovr >= 78 ? 'Titular' : 'Sexto Hombre');
+  const t = newT || { id: G.team.id, name: G.team.name, rating: G.team.rating };
   initSeason('NBA', t.name, t.rating, t.id);
-  addFeed(`TEMPORADA NBA ${G.year}`, `Arranca tu año #${G.nbaYear} en ${t.name} con rol de ${G.player.role}.`);
-  saveGame();
-  closeModal();
-  renderAll();
+  saveGame(); closeModal(); renderAll();
 }
 
 /* ============================================================================
-   UPGRADES (VC ATTRIBUTES, CAP BREAKERS & BADGES)
+   UPGRADES, LIFE, RENDERING & STORAGE
 ============================================================================ */
-function getAttrUpgradeCost(curVal) {
-  if (curVal < 60) return 35;
-  if (curVal < 70) return 55;
-  if (curVal < 80) return 90;
-  if (curVal < 85) return 140;
-  if (curVal < 90) return 210;
-  if (curVal < 95) return 320;
-  return 480;
-}
-
+const getAttrUpgradeCost = v => v < 60 ? 35 : v < 70 ? 55 : v < 80 ? 90 : v < 85 ? 140 : v < 90 ? 210 : v < 95 ? 320 : 480;
 function setUpgradeSubtab(sub) {
   upgradeSubtab = sub;
   document.getElementById('upgAttrsPanel').classList.toggle('hidden', sub !== 'attrs');
@@ -2008,606 +1154,158 @@ function setUpgradeSubtab(sub) {
   document.getElementById('subBtnBadges').className = sub === 'badges' ? 'btn btn-primary btn-sm' : 'btn btn-dark btn-sm';
   renderUpgradeTab();
 }
-
 function getCartTotals() {
-  let count = 0, cost = 0;
-  const simAttrs = { ...G.player.attrs };
-  for (const [id, add] of Object.entries(upgradeCart)) {
-    if (!add) continue;
-    for (let i = 0; i < add; i++) {
-      cost += getAttrUpgradeCost(simAttrs[id]);
-      simAttrs[id]++;
-      count++;
-    }
-  }
-  return { count, cost, newOvr: calcOvrFromAttrs(simAttrs, G.player.pos), simAttrs };
+  let count = 0, cost = 0, sim = { ...G.player.attrs };
+  for (const [id, add] of Object.entries(upgradeCart)) for (let i = 0; i < add; i++) { cost += getAttrUpgradeCost(sim[id]); sim[id]++; count++; }
+  return { count, cost, newOvr: calcOvrFromAttrs(sim, G.player.pos) };
 }
-
-function adjCart(id, delta) {
-  const cur = G.player.attrs[id];
-  const pot = G.player.pot[id];
+function adjCart(id, d) {
   const pend = upgradeCart[id] || 0;
-  if (delta > 0) {
-    if (cur + pend >= pot) return;
-    upgradeCart[id] = pend + 1;
-  } else {
-    if (pend <= 0) return;
-    upgradeCart[id] = pend - 1;
-  }
+  if (d > 0 && G.player.attrs[id] + pend < G.player.pot[id]) upgradeCart[id] = pend + 1;
+  else if (d < 0 && pend > 0) upgradeCart[id] = pend - 1;
   renderUpgradeTab();
 }
-
-function clearUpgradeCart() {
-  upgradeCart = {};
-  renderUpgradeTab();
-}
-
+function clearUpgradeCart() { upgradeCart = {}; renderUpgradeTab(); }
 function confirmUpgradeCart() {
-  const { count, cost } = getCartTotals();
-  if (count === 0 || cost > G.player.vc) return;
-  G.player.vc -= cost;
-  for (const [id, add] of Object.entries(upgradeCart)) {
-    G.player.attrs[id] += add;
-  }
-  upgradeCart = {};
-  showToast(`✅ +${count} mejoras aplicadas`);
-  saveGame();
-  renderAll();
+  const { count, cost } = getCartTotals(); if (!count || cost > G.player.vc) return;
+  G.player.vc -= cost; for (const [id, add] of Object.entries(upgradeCart)) G.player.attrs[id] += add;
+  upgradeCart = {}; showToast(`✅ +${count} mejoras aplicadas`); saveGame(); renderAll();
 }
-
 function useCapBreaker(id) {
-  if (G.player.capBreakers <= 0) return;
-  if (G.player.pot[id] >= 99) return;
-  G.player.pot[id] = Math.min(99, G.player.pot[id] + 1);
-  G.player.capBreakers--;
-  showToast(`🔓 Cap Breaker aplicado a ${ATTRS.find(a => a.id === id).name}`);
-  saveGame();
-  renderAll();
+  if (G.player.capBreakers <= 0 || G.player.pot[id] >= 99) return;
+  G.player.pot[id]++; G.player.capBreakers--; saveGame(); renderAll();
 }
-
-function upgradeBadge(badgeId) {
-  const b = BADGES.find(x => x.id === badgeId);
-  const curTier = G.player.badges[badgeId] || 0;
-  if (curTier >= 5 || G.player.badgePts <= 0) return;
-  const reqVal = b.req[curTier];
-  if (G.player.attrs[b.attr] < reqVal) return;
-  G.player.badges[badgeId] = curTier + 1;
-  G.player.badgePts--;
-  showToast(`🏅 ${b.name} subida a ${TIER_NAMES[curTier + 1]}`);
-  saveGame();
-  renderAll();
+function upgradeBadge(id) {
+  const b = BADGES.find(x => x.id === id), t = G.player.badges[id] || 0;
+  if (t >= 5 || G.player.badgePts <= 0 || G.player.attrs[b.attr] < b.req[t]) return;
+  G.player.badges[id] = t + 1; G.player.badgePts--; saveGame(); renderAll();
 }
-
-/* ============================================================================
-   TRAINING, ENDORSEMENTS, DECISIONS & TRADE REQUEST
-============================================================================ */
 function doTraining(type) {
-  if (G.stage === 'RETIRED') return;
-  if (G.player.trainedThisWeek) {
-    showToast('Ya entrenaste este ciclo. Juega 3 partidos.');
-    return;
-  }
+  if (G.stage === 'RETIRED' || G.player.trainedThisWeek) { showToast('Ya entrenaste este ciclo.'); return; }
   G.player.trainedThisWeek = true;
-  if (type === 'shoot') {
-    G.player.vc += 180;
-    G.player.badgePts += 1;
-    G.player.energy = clamp(G.player.energy - 6, 20, 100);
-    addFeed('ENTRENAMIENTO: TIRO', 'Sesión brutal de 500 triples. +180 VC y +1 Punto de Insignia.');
-    showToast('🎯 +180 VC • +1 Pt Insignia');
-  } else if (type === 'film') {
-    G.player.chemistry = clamp(G.player.chemistry + 10, 0, 100);
-    G.player.vc += 120;
-    addFeed('ENTRENAMIENTO: VÍDEO', 'Analizas defensas con el cuerpo técnico. +10 Química y +120 VC.');
-    showToast('📼 +10 Química • +120 VC');
-  } else if (type === 'gym') {
-    G.player.vc += 210;
-    G.player.fans += 450;
-    G.player.energy = clamp(G.player.energy - 5, 20, 100);
-    addFeed('ENTRENAMIENTO: GIMNASIO', 'Trabajo de explosividad y fuerza. +210 VC y +450 fans.');
-    showToast('🏋️ +210 VC • +450 fans');
-  } else if (type === 'rest') {
-    G.player.energy = 100;
-    G.player.morale = clamp(G.player.morale + 8, 0, 100);
-    addFeed('RECUPERACIÓN', 'Día completo de crioterapia y fisioterapia. Energía al 100%.');
-    showToast('🧊 Energía restaurada al 100%');
-  }
-  saveGame();
-  renderAll();
+  if (type === 'shoot') { G.player.vc += 180; G.player.badgePts += 1; G.player.energy = clamp(G.player.energy - 6, 20, 100); showToast('🎯 +180 VC • +1 Pt Insignia'); }
+  else if (type === 'film') { G.player.chemistry = clamp(G.player.chemistry + 10, 0, 100); G.player.vc += 120; showToast('📼 +10 Química'); }
+  else if (type === 'gym') { G.player.vc += 210; G.player.fans += 450; G.player.energy = clamp(G.player.energy - 5, 20, 100); showToast('🏋️ +210 VC'); }
+  else { G.player.energy = 100; showToast('🧊 Energía al 100%'); }
+  saveGame(); renderAll();
 }
-
-function signEndorsement(brandId) {
-  const b = BRANDS.find(x => x.id === brandId);
-  if (!b || G.player.endorsements.includes(brandId) || G.player.fans < b.minFans) return;
-  G.player.endorsements.push(brandId);
-  G.player.vc += b.bonus;
-  addFeed('NUEVO PATROCINADOR', `¡Firmas con ${b.name}! Bono de +${b.bonus} VC y +${b.vcPerGame} VC por partido.`);
-  showToast(`✍️ Contrato firmado con ${b.name}`);
-  saveGame();
-  renderAll();
+function signEndorsement(id) {
+  const b = BRANDS.find(x => x.id === id); if (!b || G.player.endorsements.includes(id) || G.player.fans < b.minFans) return;
+  G.player.endorsements.push(id); G.player.vc += b.bonus; showToast(`✍️ ${b.name}`); saveGame(); renderAll();
 }
-
 function triggerRandomDecision() {
-  const events = [
-    {
-      tag: 'RUEDA DE PRENSA',
-      title: 'Un periodista cuestiona tu liderazgo',
-      desc: 'Tras un partido ajustado, te preguntan si estás listo para cargar con el equipo en los minutos finales.',
-      opts: [
-        { label: '😎 "Nací para estos momentos" (+Fans, -Química)', fn: () => { G.player.fans += 2500; G.player.chemistry = clamp(G.player.chemistry - 4, 0, 100); G.player.vc += 150; } },
-        { label: '🤝 "Ganamos y perdemos juntos" (+Química, +Moral)', fn: () => { G.player.chemistry = clamp(G.player.chemistry + 8, 0, 100); G.player.morale = clamp(G.player.morale + 6, 0, 100); G.player.vc += 100; } }
-      ]
-    },
-    {
-      tag: 'PATROCINIO EXPRESS',
-      title: 'Evento comercial en el centro',
-      desc: 'Una marca local quiere grabarte un anuncio relámpago antes del próximo partido.',
-      opts: [
-        { label: '💰 Aceptar grabación (+450 VC, -10 Energía)', fn: () => { G.player.vc += 450; G.player.energy = clamp(G.player.energy - 10, 20, 100); G.player.fans += 1200; } },
-        { label: '🧊 Rechazar y descansar (+12 Energía, +Química)', fn: () => { G.player.energy = clamp(G.player.energy + 12, 0, 100); G.player.chemistry = clamp(G.player.chemistry + 3, 0, 100); } }
-      ]
-    }
-  ];
-  const ev = pick(events);
+  const ev = { tag: 'RUEDA DE PRENSA', title: '¿Listo para liderar al equipo?', desc: 'Un periodista te pregunta por tu papel en los finales cerrados.', opts: [{ label: '😎 "Nací para esto" (+Fans)', fn: () => { G.player.fans += 2500; G.player.vc += 150; } }, { label: '🤝 "Ganamos juntos" (+Química)', fn: () => { G.player.chemistry = clamp(G.player.chemistry + 8, 0, 100); G.player.vc += 100; } }] };
   window._curDecision = ev;
-  openModal(`
-    <span class="tag tag-purple">${ev.tag}</span>
-    <h2 class="h2" style="margin-top:8px;">${ev.title}</h2>
-    <p class="muted">${ev.desc}</p>
-    <div style="display:grid; gap:8px; margin-top:12px;">
-      ${ev.opts.map((o, i) => `<button class="btn btn-dark" onclick="resolveDecision(${i})">${o.label}</button>`).join('')}
-    </div>
-  `);
+  openModal(`<span class="tag tag-purple">${ev.tag}</span><h2 class="h2" style="margin-top:8px;">${ev.title}</h2><p class="muted">${ev.desc}</p><div style="display:grid;gap:8px;margin-top:12px;">${ev.opts.map((o,i)=>`<button class="btn btn-dark" onclick="window._curDecision.opts[${i}].fn();saveGame();closeModal();renderAll();">${o.label}</button>`).join('')}</div>`);
 }
-
-function resolveDecision(idx) {
-  const opt = window._curDecision.opts[idx];
-  opt.fn();
-  addFeed(window._curDecision.tag, `Elegiste: ${opt.label}`);
-  saveGame();
-  closeModal();
-  renderAll();
-}
-
 function requestTrade() {
   if (G.stage !== 'NBA') return;
   const dest = pick(NBA_TEAMS.filter(t => t.id !== G.team.id));
   G.team = G.season.teams.find(t => t.id === dest.id) || { ...dest, w: 0, l: 0 };
-  G.player.contract.team = dest.name;
-  G.player.chemistry = 60;
-  addFeed('TRASPASO NBA', `¡Tu agente consigue el traspaso! Ahora juegas en ${dest.name}.`);
-  showToast(`🔁 Traspasado a ${dest.name}`);
-  saveGame();
-  renderAll();
+  G.player.contract.team = dest.name; G.player.chemistry = 60; showToast(`🔁 Traspasado a ${dest.name}`); saveGame(); renderAll();
 }
-
-function retirePlayer() {
-  if (!confirm('¿Seguro que quieres retirar a tu jugador y cerrar su carrera?')) return;
-  G.stage = 'RETIRED';
-  saveGame();
-  renderAll();
-}
-
-/* ============================================================================
-   RENDERING FUNCTIONS
-============================================================================ */
+function retirePlayer() { if (!confirm('¿Retirar a tu jugador?')) return; G.stage = 'RETIRED'; saveGame(); renderAll(); }
 function getTeamRank() {
   relinkTeamRef();
-  const list = G.stage === 'NBA'
-    ? G.season.teams.filter(t => t.conf === G.team.conf)
-    : [...G.season.teams];
+  const list = G.stage === 'NBA' ? G.season.teams.filter(t => t.conf === G.team.conf) : [...G.season.teams];
   list.sort((a, b) => (b.w - a.w) || (b.rating - a.rating));
   return list.findIndex(t => t.id === G.team.id) + 1;
 }
-
 function renderAll() {
-  if (!G) return;
-  relinkTeamRef();
-  const ovr = getPlayerOvr();
-  document.getElementById('topOvr').textContent = ovr;
+  if (!G) return; relinkTeamRef();
+  document.getElementById('topOvr').textContent = getPlayerOvr();
   document.getElementById('topName').textContent = `${G.player.first} ${G.player.last} #${G.player.num}`;
   document.getElementById('topSub').textContent = `${stageLabel()} • ${G.team.name}`;
   document.getElementById('topVC').textContent = G.player.vc.toLocaleString();
-
-  renderHomeTab();
-  renderUpgradeTab();
-  renderLeagueTab();
-  renderLifeTab();
-  renderProfileTab();
+  renderHomeTab(); renderUpgradeTab(); renderLeagueTab(); renderLifeTab(); renderProfileTab();
 }
-
 function renderHomeTab() {
-  const rank = getTeamRank();
-  const st = G.season.stats;
-  const gp = Math.max(1, st.gp);
-
-  document.getElementById('stageHeaderCard').innerHTML = `
-    <div class="between">
-      <div>
-        <span class="tag tag-gold">${stageLabel()} • ${G.year}</span>
-        <div class="h2" style="margin-top:6px;">${G.team.name}</div>
-        <div class="small muted">Récord: <strong style="color:var(--text);">${G.team.w}-${G.team.l}</strong> • Puesto <strong>#${rank}</strong> ${G.stage === 'NBA' ? G.team.conf : ''}</div>
-      </div>
-      <div style="text-align:right;">
-        <div class="small muted">${G.stage === 'HS' ? 'Ranking HS' : (G.stage === 'NBA' ? 'Rol Equipo' : 'Mock Draft')}</div>
-        <div style="font-size:20px; font-weight:900; color:var(--cyan);">
-          ${G.stage === 'HS' ? '#' + G.player.hsRank : (G.stage === 'NBA' ? G.player.role : '#' + (G.player.mockPick || 40))}
-        </div>
-      </div>
-    </div>
-  `;
-
-  const nextBadge = document.getElementById('nextGameBadge');
-  const nextBox = document.getElementById('nextMatchupBox');
-  const simWrap = document.getElementById('simButtonsWrap');
-
-  if (G.stage === 'RETIRED') {
-    nextBadge.textContent = 'Retirado';
-    nextBox.innerHTML = `<div class="muted">Tu carrera ha finalizado. Revisa tus récords y trofeos en la pestaña Perfil.</div>`;
-    simWrap.classList.add('hidden');
-  } else if (G.pendingAction) {
-    simWrap.classList.add('hidden');
-    nextBadge.textContent = 'Decisión Pendiente';
-    nextBox.innerHTML = `<button class="btn btn-primary" onclick="openPendingOffseason()">📋 Abrir decisión de fin de temporada</button>`;
-  } else if (G.season.played >= G.season.totalGames && (!G.playoffs || G.playoffs.finished)) {
-    simWrap.classList.add('hidden');
-    nextBadge.textContent = 'Temporada Finalizada';
-    nextBox.innerHTML = `
-      <div class="muted" style="margin-bottom:10px;">Has completado los ${G.season.totalGames} partidos de temporada regular.</div>
-      <button class="btn btn-primary" onclick="forceSeasonEnd()">🚀 Ir a Playoffs / Draft NBA →</button>
-    `;
+  const rank = getTeamRank(), st = G.season.stats, gp = Math.max(1, st.gp);
+  document.getElementById('stageHeaderCard').innerHTML = `<div class="between"><div><span class="tag tag-gold">${stageLabel()} • ${G.year}</span><div class="h2" style="margin-top:6px;">${G.team.name}</div><div class="small muted">Récord: <strong style="color:var(--text);">${G.team.w}-${G.team.l}</strong> • Puesto <strong>#${rank}</strong> ${G.stage==='NBA'?G.team.conf:''}</div></div><div style="text-align:right;"><div class="small muted">${G.stage==='HS'?'Ranking HS':(G.stage==='NBA'?'Rol Equipo':'Mock Draft')}</div><div style="font-size:20px;font-weight:900;color:var(--cyan);">${G.stage==='HS'?'#'+G.player.hsRank:(G.stage==='NBA'?G.player.role:'#'+(G.player.mockPick||40))}</div></div></div>`;
+  const nextBadge = document.getElementById('nextGameBadge'), nextBox = document.getElementById('nextMatchupBox'), simWrap = document.getElementById('simButtonsWrap');
+  if (G.stage === 'RETIRED') { nextBadge.textContent = 'Retirado'; nextBox.innerHTML = `<div class="muted">Carrera finalizada.</div>`; simWrap.classList.add('hidden'); }
+  else if (G.pendingAction) { simWrap.classList.add('hidden'); nextBadge.textContent = 'Decisión Pendiente'; nextBox.innerHTML = `<button class="btn btn-primary" onclick="openPendingOffseason()">📋 Abrir decisión de fin de temporada</button>`; }
+  else if (G.season.played >= G.season.totalGames && (!G.playoffs || G.playoffs.finished)) {
+    simWrap.classList.add('hidden'); nextBadge.textContent = 'Temporada Finalizada';
+    nextBox.innerHTML = `<div class="muted" style="margin-bottom:10px;">Has completado los ${G.season.totalGames} partidos.</div><button class="btn btn-primary" onclick="forceSeasonEnd()">🚀 Ir a Playoffs / Draft NBA →</button>`;
   } else {
     simWrap.classList.remove('hidden');
     const isPO = !!(G.playoffs && !G.playoffs.finished);
-    const sched = isPO
-      ? { oppName: G.playoffs.opp.name, oppRating: G.playoffs.opp.rating, home: G.playoffs.gameNum % 2 === 1 }
-      : G.season.schedule[G.season.played];
+    const sched = isPO ? { oppName: G.playoffs.opp.name, oppRating: G.playoffs.opp.rating, home: G.playoffs.gameNum % 2 === 1 } : G.season.schedule[G.season.played];
     nextBadge.textContent = isPO ? `${G.playoffs.roundName} (${G.playoffs.myW}-${G.playoffs.oppW})` : `Partido ${Math.min(G.season.played + 1, G.season.totalGames)} / ${G.season.totalGames}`;
-    nextBox.innerHTML = sched ? `
-      <div class="between" style="padding:10px; background:var(--bg3); border-radius:12px;">
-        <div>
-          <div class="small muted">${sched.home ? '🏠 LOCAL' : '✈️ VISITANTE'}</div>
-          <div style="font-size:16px; font-weight:900;">vs ${sched.oppName}</div>
-        </div>
-        <div class="tag tag-gold">Rival ${sched.oppRating}</div>
-      </div>
-    ` : `<button class="btn btn-primary" onclick="forceSeasonEnd()">🚀 Ir a Playoffs / Draft NBA →</button>`;
+    nextBox.innerHTML = sched ? `<div class="between" style="padding:10px;background:var(--bg3);border-radius:12px;"><div><div class="small muted">${sched.home?'🏠 LOCAL':'✈️ VISITANTE'}</div><div style="font-size:16px;font-weight:900;">vs ${sched.oppName}</div></div><div class="tag tag-gold">Rival ${sched.oppRating}</div></div>` : `<button class="btn btn-primary" onclick="forceSeasonEnd()">🚀 Ir a Playoffs / Draft NBA →</button>`;
   }
-
   document.getElementById('seasonGamesTxt').textContent = `${st.gp} PJ`;
-  const ppg = (st.pts / gp).toFixed(1);
-  const rpg = (st.reb / gp).toFixed(1);
-  const apg = (st.ast / gp).toFixed(1);
-  const fg = st.fga ? Math.round((st.fgm / st.fga) * 100) : 0;
-  document.getElementById('seasonStatsGrid').innerHTML = `
-    <div class="stat-box"><div class="stat-val" style="color:var(--gold);">${st.gp ? ppg : '0.0'}</div><div class="stat-lbl">PTS</div></div>
-    <div class="stat-box"><div class="stat-val">${st.gp ? rpg : '0.0'}</div><div class="stat-lbl">REB</div></div>
-    <div class="stat-box"><div class="stat-val">${st.gp ? apg : '0.0'}</div><div class="stat-lbl">AST</div></div>
-    <div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${fg}%</div><div class="stat-lbl">FG%</div></div>
-  `;
-
-  document.getElementById('newsFeed').innerHTML = G.feed.slice(0, 6).map(f => `
-    <div class="feed-item">
-      <div class="feed-meta">${f.tag} • ${f.time}</div>
-      <div>${f.text}</div>
-    </div>
-  `).join('') || '<div class="muted small">Aún no hay noticias.</div>';
+  document.getElementById('seasonStatsGrid').innerHTML = `<div class="stat-box"><div class="stat-val" style="color:var(--gold);">${st.gp?(st.pts/gp).toFixed(1):'0.0'}</div><div class="stat-lbl">PTS</div></div><div class="stat-box"><div class="stat-val">${st.gp?(st.reb/gp).toFixed(1):'0.0'}</div><div class="stat-lbl">REB</div></div><div class="stat-box"><div class="stat-val">${st.gp?(st.ast/gp).toFixed(1):'0.0'}</div><div class="stat-lbl">AST</div></div><div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${st.fga?Math.round((st.fgm/st.fga)*100):0}%</div><div class="stat-lbl">FG%</div></div>`;
+  document.getElementById('newsFeed').innerHTML = G.feed.slice(0, 6).map(f => `<div class="feed-item"><div class="feed-meta">${f.tag} • ${f.time}</div><div>${f.text}</div></div>`).join('') || '<div class="muted small">Aún no hay noticias.</div>';
 }
-
-function forceSeasonEnd() {
-  if (G.stage === 'NCAA' || G.stage === 'GLEAGUE') {
-    G.playoffs = null;
-    G.pendingAction = 'COLLEGE_DECISION';
-    saveGame();
-    openCollegeDecisionModal();
-  } else if (G.stage === 'HS') {
-    G.playoffs = null;
-    G.pendingAction = 'HS_OFFERS';
-    saveGame();
-    openCollegeOffersModal();
-  } else if (G.stage === 'NBA') {
-    G.playoffs = null;
-    G.pendingAction = 'NBA_OFFSEASON';
-    saveGame();
-    openNBAOffseasonModal();
-  }
-}
-
 function renderUpgradeTab() {
-  const ovr = getPlayerOvr();
-  const potOvr = calcOvrFromAttrs(G.player.pot, G.player.pos);
-  document.getElementById('upgArch').textContent = G.player.arch;
-  document.getElementById('upgOvrNow').textContent = ovr;
-  document.getElementById('upgOvrPot').textContent = potOvr;
-  document.getElementById('capBreakerPill').textContent = `🔓 ${G.player.capBreakers} Cap Breakers`;
-  document.getElementById('badgePtsTxt').textContent = G.player.badgePts;
-
+  document.getElementById('upgArch').textContent = G.player.arch; document.getElementById('upgOvrNow').textContent = getPlayerOvr(); document.getElementById('upgOvrPot').textContent = calcOvrFromAttrs(G.player.pot, G.player.pos);
+  document.getElementById('capBreakerPill').textContent = `🔓 ${G.player.capBreakers} Cap Breakers`; document.getElementById('badgePtsTxt').textContent = G.player.badgePts;
   const { count, cost, newOvr } = getCartTotals();
   let html = '';
   for (const [catKey, info] of Object.entries(CAT_INFO)) {
     html += `<div class="cat-header ${info.cls}"><span>${info.label}</span><span>Actual / Potencial</span></div>`;
     for (const a of ATTRS.filter(x => x.cat === catKey)) {
-      const cur = G.player.attrs[a.id];
-      const pot = G.player.pot[a.id];
-      const pend = upgradeCart[a.id] || 0;
-      const tot = cur + pend;
-      const nextCost = getAttrUpgradeCost(tot);
-      const canCB = G.player.capBreakers > 0 && pot < 99;
-      html += `
-        <div class="attr-row">
-          <div>
-            <div class="attr-name">
-              <span>${a.name} ${pend > 0 ? `<span style="color:var(--cyan);font-size:11px;">(+${pend})</span>` : ''}</span>
-              <span class="small muted">${tot < pot ? nextCost + ' VC' : 'MAX'} • Pot ${pot} ${canCB ? `<button class="btn btn-dark btn-sm" style="padding:2px 6px;font-size:10px;" onclick="useCapBreaker('${a.id}')">🔓+1</button>` : ''}</span>
-            </div>
-            <div class="attr-bar">
-              <div class="attr-bar-cap" style="width:${pot}%"></div>
-              <div class="attr-bar-cur" style="width:${cur}%"></div>
-              ${pend > 0 ? `<div class="attr-bar-pend" style="left:${cur}%; width:${pend}%"></div>` : ''}
-            </div>
-          </div>
-          <div class="stepper">
-            <button class="step-btn" onclick="adjCart('${a.id}', -1)" ${pend <= 0 ? 'disabled' : ''}>-</button>
-            <div class="step-val" style="color:${pend > 0 ? 'var(--cyan)' : 'var(--text)'};">${tot}</div>
-            <button class="step-btn" onclick="adjCart('${a.id}', 1)" ${tot >= pot ? 'disabled' : ''}>+</button>
-          </div>
-        </div>
-      `;
+      const cur = G.player.attrs[a.id], pot = G.player.pot[a.id], pend = upgradeCart[a.id] || 0, tot = cur + pend;
+      const cb = G.player.capBreakers > 0 && pot < 99 ? `<button class="btn btn-dark btn-sm" style="padding:2px 6px;font-size:10px;" onclick="useCapBreaker('${a.id}')">🔓+1</button>` : '';
+      html += `<div class="attr-row"><div><div class="attr-name"><span>${a.name} ${pend>0?`<span style="color:var(--cyan);font-size:11px;">(+${pend})</span>`:''}</span><span class="small muted">${tot<pot?getAttrUpgradeCost(tot)+' VC':'MAX'} • Pot ${pot} ${cb}</span></div><div class="attr-bar"><div class="attr-bar-cap" style="width:${pot}%"></div><div class="attr-bar-cur" style="width:${cur}%"></div>${pend>0?`<div class="attr-bar-pend" style="left:${cur}%;width:${pend}%"></div>`:''}</div></div><div class="stepper"><button class="step-btn" onclick="adjCart('${a.id}',-1)" ${pend<=0?'disabled':''}>-</button><div class="step-val" style="color:${pend>0?'var(--cyan)':'var(--text)'};">${tot}</div><button class="step-btn" onclick="adjCart('${a.id}',1)" ${tot>=pot?'disabled':''}>+</button></div></div>`;
     }
   }
   document.getElementById('upgradeAttrList').innerHTML = html;
-
-  const cartBar = document.getElementById('upgradeCartBar');
-  cartBar.classList.toggle('hidden', count === 0);
-  if (count > 0) {
-    document.getElementById('cartCount').textContent = count;
-    document.getElementById('cartCost').textContent = cost.toLocaleString();
-    document.getElementById('cartNewOvr').textContent = newOvr;
-    document.getElementById('btnConfirmCart').disabled = cost > G.player.vc;
-  }
-
+  document.getElementById('upgradeCartBar').classList.toggle('hidden', count === 0);
+  if (count > 0) { document.getElementById('cartCount').textContent = count; document.getElementById('cartCost').textContent = cost.toLocaleString(); document.getElementById('cartNewOvr').textContent = newOvr; document.getElementById('btnConfirmCart').disabled = cost > G.player.vc; }
   document.getElementById('badgesList').innerHTML = BADGES.map(b => {
-    const curTier = G.player.badges[b.id] || 0;
-    const val = G.player.attrs[b.attr];
-    const attrName = ATTRS.find(x => x.id === b.attr).name;
-    const nextReq = curTier < 5 ? b.req[curTier] : null;
-    const canUp = nextReq !== null && val >= nextReq && G.player.badgePts > 0;
-    return `
-      <div class="badge-item">
-        <div>
-          <div style="font-weight:900;" class="tier-${curTier}">${b.name} <span class="small">(${TIER_NAMES[curTier]})</span></div>
-          <div class="small muted">${b.desc}</div>
-          <div class="small" style="margin-top:3px;">Req: ${attrName} ${nextReq ? nextReq : 'MAX'} (Tienes ${val})</div>
-        </div>
-        <button class="btn ${canUp ? 'btn-primary' : 'btn-dark'} btn-sm" onclick="upgradeBadge('${b.id}')" ${canUp ? '' : 'disabled'}>
-          ${curTier >= 5 ? 'MAX' : 'Subir'}
-        </button>
-      </div>
-    `;
+    const t = G.player.badges[b.id] || 0, val = G.player.attrs[b.attr], req = t < 5 ? b.req[t] : null, can = req !== null && val >= req && G.player.badgePts > 0;
+    return `<div class="badge-item"><div><div style="font-weight:900;" class="tier-${t}">${b.name} <span class="small">(${TIER_NAMES[t]})</span></div><div class="small muted">${b.desc}</div><div class="small" style="margin-top:3px;">Req: ${ATTRS.find(x=>x.id===b.attr).name} ${req||'MAX'} (${val})</div></div><button class="btn ${can?'btn-primary':'btn-dark'} btn-sm" onclick="upgradeBadge('${b.id}')" ${can?'':'disabled'}>${t>=5?'MAX':'Subir'}</button></div>`;
   }).join('');
 }
-
 function renderLeagueTab() {
   relinkTeamRef();
-  const list = G.stage === 'NBA'
-    ? G.season.teams.filter(t => t.conf === G.team.conf)
-    : [...G.season.teams];
-  list.sort((a, b) => (b.w - a.w) || (b.rating - a.rating));
-
-  document.getElementById('leagueSummaryCard').innerHTML = `
-    <div class="between">
-      <div>
-        <div class="small muted" style="font-weight:800;">${stageLabel().toUpperCase()}</div>
-        <div class="h2">${G.team.name} (${G.team.w}-${G.team.l})</div>
-      </div>
-      <span class="tag tag-gold">Puesto #${getTeamRank()}</span>
-    </div>
-  `;
-
-  document.getElementById('standingsTitle').textContent = G.stage === 'NBA' ? `Conferencia ${G.team.conf}` : 'Clasificación General';
-  document.getElementById('standingsSub').textContent = `Top 8 a Playoffs`;
-  document.getElementById('standingsTable').innerHTML = `
-    <table>
-      <thead><tr><th>#</th><th>Equipo</th><th>G</th><th>P</th><th>%</th><th>RTG</th></tr></thead>
-      <tbody>
-        ${list.map((t, i) => {
-          const tot = t.w + t.l;
-          const pct = tot ? ((t.w / tot) * 100).toFixed(0) + '%' : '-';
-          return `<tr class="${t.id === G.team.id ? 'highlight' : ''}">
-            <td>${i + 1}</td><td>${t.name}</td><td>${t.w}</td><td>${t.l}</td><td>${pct}</td><td>${t.rating}</td>
-          </tr>`;
-        }).join('')}
-      </tbody>
-    </table>
-  `;
-
-  const poCard = document.getElementById('draftOrPlayoffCard');
-  if (G.playoffs) {
-    poCard.innerHTML = `<div class="card-title">Playoffs Activos</div><div class="h2">${G.playoffs.roundName}</div><div class="muted">Serie vs ${G.playoffs.opp.name}: <strong>${G.playoffs.myW} - ${G.playoffs.oppW}</strong> (al mejor de ${G.playoffs.bestOf})</div>`;
-  } else {
-    poCard.innerHTML = `<div class="card-title">Estado de la Fase</div><div class="muted">${G.season.played}/${G.season.totalGames} partidos disputados en temporada regular.</div>`;
-  }
+  const list = (G.stage === 'NBA' ? G.season.teams.filter(t => t.conf === G.team.conf) : [...G.season.teams]).sort((a, b) => (b.w - a.w) || (b.rating - a.rating));
+  document.getElementById('leagueSummaryCard').innerHTML = `<div class="between"><div><div class="small muted" style="font-weight:800;">${stageLabel().toUpperCase()}</div><div class="h2">${G.team.name} (${G.team.w}-${G.team.l})</div></div><span class="tag tag-gold">Puesto #${getTeamRank()}</span></div>`;
+  document.getElementById('standingsTitle').textContent = G.stage === 'NBA' ? `Conferencia ${G.team.conf}` : 'Clasificación';
+  document.getElementById('standingsSub').textContent = 'Top 8 a Playoffs';
+  document.getElementById('standingsTable').innerHTML = `<table><thead><tr><th>#</th><th>Equipo</th><th>G</th><th>P</th><th>%</th><th>RTG</th></tr></thead><tbody>${list.map((t,i)=>`<tr class="${t.id===G.team.id?'highlight':''}"><td>${i+1}</td><td>${t.name}</td><td>${t.w}</td><td>${t.l}</td><td>${t.w+t.l?Math.round(t.w/(t.w+t.l)*100)+'%':'-'}</td><td>${t.rating}</td></tr>`).join('')}</tbody></table>`;
+  document.getElementById('draftOrPlayoffCard').innerHTML = G.playoffs ? `<div class="card-title">Playoffs Activos</div><div class="h2">${G.playoffs.roundName}</div><div class="muted">Serie vs ${G.playoffs.opp.name}: <strong>${G.playoffs.myW} - ${G.playoffs.oppW}</strong></div>` : `<div class="card-title">Estado de la Fase</div><div class="muted">${G.season.played}/${G.season.totalGames} partidos jugados.</div>`;
 }
-
 function renderLifeTab() {
   const p = G.player;
-  document.getElementById('lifeMetricsGrid').innerHTML = `
-    <div class="stat-box"><div class="stat-val" style="color:${p.energy >= 65 ? 'var(--green)' : 'var(--orange)'};">${p.energy}%</div><div class="stat-lbl">Energía</div></div>
-    <div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${Math.round(p.chemistry)}%</div><div class="stat-lbl">Química</div></div>
-    <div class="stat-box"><div class="stat-val" style="color:var(--gold);">${p.fans.toLocaleString()}</div><div class="stat-lbl">Fans</div></div>
-  `;
-  document.getElementById('trainLimitTxt').textContent = p.trainedThisWeek ? 'Completado este ciclo' : 'Disponible ahora';
-
-  document.getElementById('contractBox').innerHTML = `
-    <div class="between" style="padding:10px; background:var(--bg3); border-radius:11px;">
-      <div>
-        <div style="font-weight:900;">${p.contract.team}</div>
-        <div class="small muted">${p.contract.yearsLeft} año(s) restante(s) • ${p.contract.vcGame} VC/partido</div>
-      </div>
-      <div class="tag tag-gold">${p.contract.salary ? fmtMoney(p.contract.salary) + '/a' : 'Amateur'}</div>
-    </div>
-  `;
-
+  document.getElementById('lifeMetricsGrid').innerHTML = `<div class="stat-box"><div class="stat-val" style="color:${p.energy>=65?'var(--green)':'var(--orange)'};">${p.energy}%</div><div class="stat-lbl">Energía</div></div><div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${Math.round(p.chemistry)}%</div><div class="stat-lbl">Química</div></div><div class="stat-box"><div class="stat-val" style="color:var(--gold);">${p.fans.toLocaleString()}</div><div class="stat-lbl">Fans</div></div>`;
+  document.getElementById('trainLimitTxt').textContent = p.trainedThisWeek ? 'Completado' : 'Disponible';
+  document.getElementById('contractBox').innerHTML = `<div class="between" style="padding:10px;background:var(--bg3);border-radius:11px;"><div><div style="font-weight:900;">${p.contract.team}</div><div class="small muted">${p.contract.yearsLeft} año(s) • ${p.contract.vcGame} VC/PJ</div></div><div class="tag tag-gold">${p.contract.salary?fmtMoney(p.contract.salary)+'/a':'Amateur'}</div></div>`;
   document.getElementById('endorsementsBox').innerHTML = BRANDS.map(b => {
-    const signed = p.endorsements.includes(b.id);
-    const eligible = p.fans >= b.minFans;
-    return `
-      <div class="between" style="padding:9px 10px; background:var(--bg3); border-radius:10px; margin-bottom:6px;">
-        <div>
-          <div style="font-weight:800; font-size:13px;">${b.name} ${signed ? '<span class="tag tag-green">Activo</span>' : ''}</div>
-          <div class="small muted">+${b.vcPerGame} VC/PJ • Bono ${b.bonus} VC • Req: ${(b.minFans/1000)}K fans</div>
-        </div>
-        ${signed ? '' : `<button class="btn ${eligible ? 'btn-primary' : 'btn-dark'} btn-sm" onclick="signEndorsement('${b.id}')" ${eligible ? '' : 'disabled'}>Firmar</button>`}
-      </div>
-    `;
+    const s = p.endorsements.includes(b.id), ok = p.fans >= b.minFans;
+    return `<div class="between" style="padding:9px 10px;background:var(--bg3);border-radius:10px;margin-bottom:6px;"><div><div style="font-weight:800;font-size:13px;">${b.name} ${s?'<span class="tag tag-green">Activo</span>':''}</div><div class="small muted">+${b.vcPerGame} VC/PJ • Req ${(b.minFans/1000)}K fans</div></div>${s?'':`<button class="btn ${ok?'btn-primary':'btn-dark'} btn-sm" onclick="signEndorsement('${b.id}')" ${ok?'':'disabled'}>Firmar</button>`}</div>`;
   }).join('');
-
-  document.getElementById('careerActionsBox').innerHTML = G.stage === 'NBA' ? `
-    <div class="grid2">
-      <button class="btn btn-dark" onclick="requestTrade()">🔁 Pedir Traspaso</button>
-      <button class="btn btn-danger" onclick="retirePlayer()">👋 Retirarse</button>
-    </div>
-  ` : `<div class="muted small">Las opciones de traspaso y retirada se desbloquean al llegar a la NBA.</div>`;
+  document.getElementById('careerActionsBox').innerHTML = G.stage === 'NBA' ? `<div class="grid2"><button class="btn btn-dark" onclick="requestTrade()">🔁 Pedir Traspaso</button><button class="btn btn-danger" onclick="retirePlayer()">👋 Retirarse</button></div>` : `<div class="muted small">Disponible al llegar a la NBA.</div>`;
 }
-
 function renderProfileTab() {
-  const p = G.player;
-  const h = G.career.highs;
-  document.getElementById('profileHeroCard').innerHTML = `
-    <div class="between">
-      <div>
-        <div class="h2">${p.first} ${p.last} #${p.num}</div>
-        <div class="small muted">${p.pos} • ${p.arch} • ${p.age} años</div>
-        <div class="small muted">${fmtHeight(p.height)} • ${fmtWeight(p.weight)} • Env: ${p.wing} cm</div>
-      </div>
-      <div class="ovr-badge" style="width:54px;height:54px;font-size:22px;"><div>${getPlayerOvr()}</div><span>OVR</span></div>
-    </div>
-    <div class="grid3" style="margin-top:12px;">
-      <div class="stat-box"><div class="stat-val" style="color:var(--gold);">${G.career.rings}</div><div class="stat-lbl">Anillos</div></div>
-      <div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${G.career.allStars}</div><div class="stat-lbl">All-Star</div></div>
-      <div class="stat-box"><div class="stat-val" style="color:var(--purple);">${G.career.mvps}</div><div class="stat-lbl">MVPs</div></div>
-    </div>
-  `;
-
-  document.getElementById('careerHighsGrid').innerHTML = `
-    <div class="stat-box"><div class="stat-val" style="color:var(--gold);">${h.pts}</div><div class="stat-lbl">PTS Max</div></div>
-    <div class="stat-box"><div class="stat-val">${h.reb}</div><div class="stat-lbl">REB Max</div></div>
-    <div class="stat-box"><div class="stat-val">${h.ast}</div><div class="stat-lbl">AST Max</div></div>
-    <div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${h.tpm}</div><div class="stat-lbl">3PM Max</div></div>
-  `;
-
-  document.getElementById('trophiesBox').innerHTML = G.career.trophies.length
-    ? G.career.trophies.map(t => `<span class="tag tag-gold" style="margin:3px;">${t}</span>`).join('')
-    : '<div class="muted small">Aún no has ganado trofeos o premios.</div>';
-
-  document.getElementById('careerHistoryTable').innerHTML = G.career.history.length ? `
-    <table>
-      <thead><tr><th>Año</th><th>Equipo</th><th>OVR</th><th>PJ</th><th>PTS</th><th>REB</th><th>AST</th><th>Nota</th></tr></thead>
-      <tbody>
-        ${G.career.history.map(r => `<tr>
-          <td>${r.year}</td><td>${r.team}</td><td>${r.ovr}</td><td>${r.gp}</td><td>${r.ppg}</td><td>${r.rpg}</td><td>${r.apg}</td><td>${r.note}</td>
-        </tr>`).join('')}
-      </tbody>
-    </table>
-  ` : '<div class="muted small">Completa tu primera temporada para ver el historial.</div>';
+  const p = G.player, h = G.career.highs;
+  document.getElementById('profileHeroCard').innerHTML = `<div class="between"><div><div class="h2">${p.first} ${p.last} #${p.num}</div><div class="small muted">${p.pos} • ${p.arch} • ${p.age} años</div></div><div class="ovr-badge" style="width:54px;height:54px;font-size:22px;"><div>${getPlayerOvr()}</div><span>OVR</span></div></div><div class="grid3" style="margin-top:12px;"><div class="stat-box"><div class="stat-val" style="color:var(--gold);">${G.career.rings}</div><div class="stat-lbl">Anillos</div></div><div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${G.career.allStars}</div><div class="stat-lbl">All-Star</div></div><div class="stat-box"><div class="stat-val" style="color:var(--purple);">${G.career.mvps}</div><div class="stat-lbl">MVPs</div></div></div>`;
+  document.getElementById('careerHighsGrid').innerHTML = `<div class="stat-box"><div class="stat-val" style="color:var(--gold);">${h.pts}</div><div class="stat-lbl">PTS</div></div><div class="stat-box"><div class="stat-val">${h.reb}</div><div class="stat-lbl">REB</div></div><div class="stat-box"><div class="stat-val">${h.ast}</div><div class="stat-lbl">AST</div></div><div class="stat-box"><div class="stat-val" style="color:var(--cyan);">${h.tpm}</div><div class="stat-lbl">3PM</div></div>`;
+  document.getElementById('trophiesBox').innerHTML = G.career.trophies.length ? G.career.trophies.map(t => `<span class="tag tag-gold" style="margin:3px;">${t}</span>`).join('') : '<div class="muted small">Sin trofeos aún.</div>';
+  document.getElementById('careerHistoryTable').innerHTML = G.career.history.length ? `<table><thead><tr><th>Año</th><th>Equipo</th><th>OVR</th><th>PJ</th><th>PTS</th><th>REB</th><th>AST</th><th>Nota</th></tr></thead><tbody>${G.career.history.map(r=>`<tr><td>${r.year}</td><td>${r.team}</td><td>${r.ovr}</td><td>${r.gp}</td><td>${r.ppg}</td><td>${r.rpg}</td><td>${r.apg}</td><td>${r.note}</td></tr>`).join('')}</tbody></table>` : '<div class="muted small">Sin temporadas completadas.</div>';
 }
-
-/* ============================================================================
-   NAVIGATION, MODALS & SAVE/LOAD
-============================================================================ */
 function switchTab(tab) {
   document.querySelectorAll('main section').forEach(s => s.classList.add('hidden'));
   document.getElementById(`tab-${tab}`).classList.remove('hidden');
   document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-
-function openModal(html) {
-  document.getElementById('modalContent').innerHTML = html;
-  document.getElementById('modalBackdrop').classList.remove('hidden');
-}
-function closeModal() {
-  document.getElementById('modalBackdrop').classList.add('hidden');
-}
-
-function saveGame() {
-  try { localStorage.setItem(SAVE_KEY, JSON.stringify(G)); } catch (e) {}
-}
-
+function openModal(html) { document.getElementById('modalContent').innerHTML = html; document.getElementById('modalBackdrop').classList.remove('hidden'); }
+function closeModal() { document.getElementById('modalBackdrop').classList.add('hidden'); }
+function saveGame() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(G)); } catch (e) {} }
 function openBackupModal() {
   const code = G ? btoa(unescape(encodeURIComponent(JSON.stringify(G)))) : '';
-  openModal(`
-    <div class="between" style="margin-bottom:10px;">
-      <h2 class="h2" style="margin:0;">Guardado y Ajustes</h2>
-      <button class="btn btn-dark btn-sm" onclick="closeModal()">✕</button>
-    </div>
-    <p class="small muted">Tu partida se guarda automáticamente en el navegador. También puedes copiar o importar tu código de respaldo.</p>
-    <textarea id="backupCodeArea" class="input" rows="4" style="font-size:11px; margin-bottom:10px;" placeholder="Pega aquí tu código de guardado...">${code}</textarea>
-    <div class="grid2" style="margin-bottom:10px;">
-      <button class="btn btn-cyan btn-sm" style="width:100%;" onclick="copyBackupCode()">Copiar Código</button>
-      <button class="btn btn-green btn-sm" style="width:100%;" onclick="importBackupCode()">Importar Código</button>
-    </div>
-    <button class="btn btn-danger btn-sm" style="width:100%;" onclick="newCareerConfirm()">🗑️ Nueva Carrera</button>
-  `);
+  openModal(`<div class="between" style="margin-bottom:10px;"><h2 class="h2" style="margin:0;">Guardado y Ajustes</h2><button class="btn btn-dark btn-sm" onclick="closeModal()">✕</button></div><textarea id="backupCodeArea" class="input" rows="4" style="font-size:11px;margin-bottom:10px;" placeholder="Código de respaldo...">${code}</textarea><div class="grid2" style="margin-bottom:10px;"><button class="btn btn-cyan btn-sm" style="width:100%;" onclick="copyBackupCode()">Copiar Código</button><button class="btn btn-green btn-sm" style="width:100%;" onclick="importBackupCode()">Importar Código</button></div><button class="btn btn-danger btn-sm" style="width:100%;" onclick="newCareerConfirm()">🗑️ Nueva Carrera</button>`);
 }
-
-function copyBackupCode() {
-  const el = document.getElementById('backupCodeArea');
-  el.select();
-  navigator.clipboard?.writeText(el.value);
-  showToast('Código copiado');
-}
-
-function importBackupCode() {
-  try {
-    const raw = document.getElementById('backupCodeArea').value.trim();
-    const parsed = JSON.parse(decodeURIComponent(escape(atob(raw))));
-    if (!parsed.player || !parsed.season) throw new Error('inválido');
-    G = parsed;
-    relinkTeamRef();
-    saveGame();
-    closeModal();
-    enterGameScreen();
-    showToast('✅ Partida importada');
-  } catch (e) {
-    showToast('Código inválido');
-  }
-}
-
-function newCareerConfirm() {
-  if (!confirm('¿Empezar una nueva carrera? Se perderá el guardado actual.')) return;
-  localStorage.removeItem(SAVE_KEY);
-  G = null;
-  closeModal();
-  document.getElementById('gameScreen').classList.add('hidden');
-  document.getElementById('builderScreen').classList.remove('hidden');
-  goBuilderStep(1);
-}
-
-function resumeSavedCareer() {
-  try {
-    const raw = localStorage.getItem(SAVE_KEY);
-    if (!raw) return;
-    G = JSON.parse(raw);
-    relinkTeamRef();
-    enterGameScreen();
-  } catch (e) {}
-}
-
-function enterGameScreen() {
-  document.getElementById('builderScreen').classList.add('hidden');
-  document.getElementById('gameScreen').classList.remove('hidden');
-  renderAll();
-  if (G.pendingAction || (G.playoffs && G.playoffs.finished) || (G.season && G.season.played >= G.season.totalGames && !G.playoffs)) {
-    openPendingOffseason();
-  }
-}
-
-window.addEventListener('DOMContentLoaded', () => {
-  initBuilder();
-  if (localStorage.getItem(SAVE_KEY)) {
-    document.getElementById('btnLoadExisting').classList.remove('hidden');
-  }
-});
+function copyBackupCode() { const el = document.getElementById('backupCodeArea'); el.select(); navigator.clipboard?.writeText(el.value); showToast('Código copiado'); }
+function importBackupCode() { try { const p = JSON.parse(decodeURIComponent(escape(atob(document.getElementById('backupCodeArea').value.trim())))); if (!p.player || !p.season) throw new Error(); G = p; relinkTeamRef(); saveGame(); closeModal(); enterGameScreen(); showToast('✅ Partida importada'); } catch (e) { showToast('Código inválido'); } }
+function newCareerConfirm() { if (!confirm('¿Empezar nueva carrera?')) return; localStorage.removeItem(SAVE_KEY); G = null; closeModal(); document.getElementById('gameScreen').classList.add('hidden'); document.getElementById('builderScreen').classList.remove('hidden'); goBuilderStep(1); }
+function resumeSavedCareer() { try { const r = localStorage.getItem(SAVE_KEY); if (!r) return; G = JSON.parse(r); relinkTeamRef(); enterGameScreen(); } catch (e) {} }
+function enterGameScreen() { document.getElementById('builderScreen').classList.add('hidden'); document.getElementById('gameScreen').classList.remove('hidden'); renderAll(); if (G.pendingAction || (G.playoffs && G.playoffs.finished) || (G.season && G.season.played >= G.season.totalGames && !G.playoffs)) openPendingOffseason(); }
+window.addEventListener('DOMContentLoaded', () => { initBuilder(); if (localStorage.getItem(SAVE_KEY)) document.getElementById('btnLoadExisting').classList.remove('hidden'); });
 </script>
 </body>
 </html>

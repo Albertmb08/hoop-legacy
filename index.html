@@ -2248,13 +2248,20 @@ function renderHomeTab() {
     simWrap.classList.add('hidden');
     nextBadge.textContent = 'Decisión Pendiente';
     nextBox.innerHTML = `<button class="btn btn-primary" onclick="openPendingOffseason()">📋 Abrir decisión de fin de temporada</button>`;
+  } else if (G.season.played >= G.season.totalGames && (!G.playoffs || G.playoffs.finished)) {
+    simWrap.classList.add('hidden');
+    nextBadge.textContent = 'Temporada Finalizada';
+    nextBox.innerHTML = `
+      <div class="muted" style="margin-bottom:10px;">Has completado los ${G.season.totalGames} partidos de temporada regular.</div>
+      <button class="btn btn-primary" onclick="forceSeasonEnd()">🚀 Ir a Playoffs / Draft NBA →</button>
+    `;
   } else {
     simWrap.classList.remove('hidden');
     const isPO = !!(G.playoffs && !G.playoffs.finished);
     const sched = isPO
       ? { oppName: G.playoffs.opp.name, oppRating: G.playoffs.opp.rating, home: G.playoffs.gameNum % 2 === 1 }
       : G.season.schedule[G.season.played];
-    nextBadge.textContent = isPO ? `${G.playoffs.roundName} (${G.playoffs.myW}-${G.playoffs.oppW})` : `Partido ${G.season.played + 1} / ${G.season.totalGames}`;
+    nextBadge.textContent = isPO ? `${G.playoffs.roundName} (${G.playoffs.myW}-${G.playoffs.oppW})` : `Partido ${Math.min(G.season.played + 1, G.season.totalGames)} / ${G.season.totalGames}`;
     nextBox.innerHTML = sched ? `
       <div class="between" style="padding:10px; background:var(--bg3); border-radius:12px;">
         <div>
@@ -2263,7 +2270,7 @@ function renderHomeTab() {
         </div>
         <div class="tag tag-gold">Rival ${sched.oppRating}</div>
       </div>
-    ` : `<div class="muted">Temporada completada.</div>`;
+    ` : `<button class="btn btn-primary" onclick="forceSeasonEnd()">🚀 Ir a Playoffs / Draft NBA →</button>`;
   }
 
   document.getElementById('seasonGamesTxt').textContent = `${st.gp} PJ`;
@@ -2284,6 +2291,25 @@ function renderHomeTab() {
       <div>${f.text}</div>
     </div>
   `).join('') || '<div class="muted small">Aún no hay noticias.</div>';
+}
+
+function forceSeasonEnd() {
+  if (G.stage === 'NCAA' || G.stage === 'GLEAGUE') {
+    G.playoffs = null;
+    G.pendingAction = 'COLLEGE_DECISION';
+    saveGame();
+    openCollegeDecisionModal();
+  } else if (G.stage === 'HS') {
+    G.playoffs = null;
+    G.pendingAction = 'HS_OFFERS';
+    saveGame();
+    openCollegeOffersModal();
+  } else if (G.stage === 'NBA') {
+    G.playoffs = null;
+    G.pendingAction = 'NBA_OFFSEASON';
+    saveGame();
+    openNBAOffseasonModal();
+  }
 }
 
 function renderUpgradeTab() {
